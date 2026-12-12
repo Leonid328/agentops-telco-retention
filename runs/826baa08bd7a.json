@@ -1,0 +1,35 @@
+{
+  "run_id": "826baa08bd7a",
+  "name": "2003-RFDDX",
+  "budget_usd": 0.5,
+  "cost_usd": 0.0177,
+  "latency_ms": 139.21,
+  "stopped": false,
+  "stop_reason": "",
+  "spans": [
+    {
+      "name": "agent.plan",
+      "kind": "AGENT",
+      "tokens_in": 180,
+      "tokens_out": 40,
+      "cost_usd": 0.0066,
+      "latency_ms": 0.01
+    },
+    {
+      "name": "tool.get_customer_churn_risk",
+      "kind": "TOOL",
+      "tokens_in": 40,
+      "tokens_out": 30,
+      "cost_usd": 0.0021,
+      "latency_ms": 0.01
+    },
+    {
+      "name": "agent.offer",
+      "kind": "LLM",
+      "tokens_in": 220,
+      "tokens_out": 80,
+      "cost_usd": 0.009,
+      "latency_ms": 0.04
+    }
+  ]
+}

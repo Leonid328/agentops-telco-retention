@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retention agent cost</title>
+<style>
+  body { margin: 0; font-family: Georgia, serif; background: #f4efe6; color: #1c1915; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-weight: 500; font-size: 34px; margin-bottom: 4px; }
+  p { color: #5c564c; }
+  .stats { display: flex; gap: 16px; margin: 24px 0; }
+  .stat { background: white; border: 1px solid #e2d8c8; padding: 16px 18px; min-width: 180px; }
+  .stat b { display: block; font-size: 28px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: white; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee4d6; font-size: 14px; }
+  th { font-family: -apple-system, sans-serif; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Telco retention · cost</h1>
+  <p>Average dollars per run, and the latency of every span in the trace.</p>
+  <div class="stats">
+    <div class="stat">Runs<b>17</b></div>
+    <div class="stat">Avg $/run<b>$0.0346</b></div>
+    <div class="stat">Spans<b>47</b></div>
+  </div>
+  <h2>Runs</h2>
+  <table>
+    <tr><th>Run</th><th>Name</th><th>$</th><th>Latency ms</th><th>Budget</th><th>Stopped</th></tr>
+    <tr><td>02cdc20ea93b</td><td>incident-loop</td><td>0.18</td><td>1462.19</td><td>0.15</td><td>yes</td></tr><tr><td>06660b7e0331</td><td>2003-RFDDX</td><td>0.0066</td><td>2.54</td><td>0.5</td><td>no</td></tr><tr><td>4314f2a67bc5</td><td>6292-BWHBV</td><td>0.0102</td><td>7.92</td><td>0.05</td><td>no</td></tr><tr><td>5cc12d2e6f77</td><td>2003-RFDDX</td><td>0.0066</td><td>0.01</td><td>0.5</td><td>no</td></tr><tr><td>5dad6ed697ef</td><td>6292-BWHBV</td><td>0.0177</td><td>100.4</td><td>0.05</td><td>no</td></tr><tr><td>810ec3fd38a6</td><td>2003-RFDDX</td><td>0.0177</td><td>8.35</td><td>0.5</td><td>no</td></tr><tr><td>81c788ea8753</td><td>6292-BWHBV</td><td>0.0177</td><td>0.05</td><td>0.05</td><td>no</td></tr><tr><td>826baa08bd7a</td><td>2003-RFDDX</td><td>0.0177</td><td>139.21</td><td>0.5</td><td>no</td></tr><tr><td>9df6f24e1edf</td><td>6292-BWHBV</td><td>0.0177</td><td>8.75</td><td>0.05</td><td>no</td></tr><tr><td>a08561f93c42</td><td>incident-loop</td><td>0.18</td><td>1177.01</td><td>0.15</td><td>yes</td></tr><tr><td>aec2c8f1647d</td><td>2003-RFDDX</td><td>0.0177</td><td>215.35</td><td>0.5</td><td>no</td></tr><tr><td>b78f04b7f307</td><td>6292-BWHBV</td><td>0.0177</td><td>7.88</td><td>0.05</td><td>no</td></tr><tr><td>d0a9fda2052c</td><td>2003-RFDDX</td><td>0.0177</td><td>0.08</td><td>0.5</td><td>no</td></tr><tr><td>d3660c78d0c8</td><td>2003-RFDDX</td><td>0.0177</td><td>0.02</td><td>0.5</td><td>no</td></tr><tr><td>dc264a4f7497</td><td>6292-BWHBV</td><td>0.0177</td><td>0.05</td><td>0.05</td><td>no</td></tr><tr><td>e4d5a7e3e7ca</td><td>2003-RFDDX</td><td>0.0177</td><td>137.42</td><td>0.5</td><td>no</td></tr><tr><td>f4f0b873b444</td><td>6292-BWHBV</td><td>0.0102</td><td>0.07</td><td>0.05</td><td>no</td></tr>
+  </table>
+  <h2>Spans</h2>
+  <table>
+    <tr><th>Run</th><th>Span</th><th>Kind</th><th>Latency ms</th><th>$</th></tr>
+    <tr><td>02cdc20ea93b</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>1370.06</td><td>0.06</td></tr><tr><td>02cdc20ea93b</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.03</td><td>0.06</td></tr><tr><td>02cdc20ea93b</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.02</td><td>0.06</td></tr><tr><td>06660b7e0331</td><td>agent.plan</td><td>AGENT</td><td>0.0</td><td>0.0066</td></tr><tr><td>4314f2a67bc5</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>4314f2a67bc5</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>4314f2a67bc5</td><td>tool.search_help</td><td>TOOL</td><td>0.03</td><td>0.0015</td></tr><tr><td>5cc12d2e6f77</td><td>agent.plan</td><td>AGENT</td><td>0.0</td><td>0.0066</td></tr><tr><td>5dad6ed697ef</td><td>agent.plan</td><td>AGENT</td><td>0.02</td><td>0.0066</td></tr><tr><td>5dad6ed697ef</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.01</td><td>0.0021</td></tr><tr><td>5dad6ed697ef</td><td>agent.offer</td><td>LLM</td><td>0.04</td><td>0.009</td></tr><tr><td>810ec3fd38a6</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>810ec3fd38a6</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>810ec3fd38a6</td><td>agent.offer</td><td>LLM</td><td>0.01</td><td>0.009</td></tr><tr><td>81c788ea8753</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>81c788ea8753</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>81c788ea8753</td><td>agent.offer</td><td>LLM</td><td>0.03</td><td>0.009</td></tr><tr><td>826baa08bd7a</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>826baa08bd7a</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.01</td><td>0.0021</td></tr><tr><td>826baa08bd7a</td><td>agent.offer</td><td>LLM</td><td>0.04</td><td>0.009</td></tr><tr><td>9df6f24e1edf</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>9df6f24e1edf</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>9df6f24e1edf</td><td>agent.offer</td><td>LLM</td><td>0.03</td><td>0.009</td></tr><tr><td>a08561f93c42</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>1176.27</td><td>0.06</td></tr><tr><td>a08561f93c42</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.01</td><td>0.06</td></tr><tr><td>a08561f93c42</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.06</td></tr><tr><td>aec2c8f1647d</td><td>agent.plan</td><td>AGENT</td><td>0.02</td><td>0.0066</td></tr><tr><td>aec2c8f1647d</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.01</td><td>0.0021</td></tr><tr><td>aec2c8f1647d</td><td>agent.offer</td><td>LLM</td><td>0.04</td><td>0.009</td></tr><tr><td>b78f04b7f307</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>b78f04b7f307</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>b78f04b7f307</td><td>agent.offer</td><td>LLM</td><td>0.04</td><td>0.009</td></tr><tr><td>d0a9fda2052c</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>d0a9fda2052c</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>d0a9fda2052c</td><td>agent.offer</td><td>LLM</td><td>0.03</td><td>0.009</td></tr><tr><td>d3660c78d0c8</td><td>agent.plan</td><td>AGENT</td><td>0.0</td><td>0.0066</td></tr><tr><td>d3660c78d0c8</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>d3660c78d0c8</td><td>agent.offer</td><td>LLM</td><td>0.0</td><td>0.009</td></tr><tr><td>dc264a4f7497</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>dc264a4f7497</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>dc264a4f7497</td><td>agent.offer</td><td>LLM</td><td>0.03</td><td>0.009</td></tr><tr><td>e4d5a7e3e7ca</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>e4d5a7e3e7ca</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.01</td><td>0.0021</td></tr><tr><td>e4d5a7e3e7ca</td><td>agent.offer</td><td>LLM</td><td>0.04</td><td>0.009</td></tr><tr><td>f4f0b873b444</td><td>agent.plan</td><td>AGENT</td><td>0.01</td><td>0.0066</td></tr><tr><td>f4f0b873b444</td><td>tool.get_customer_churn_risk</td><td>TOOL</td><td>0.0</td><td>0.0021</td></tr><tr><td>f4f0b873b444</td><td>tool.search_help</td><td>TOOL</td><td>0.04</td><td>0.0015</td></tr>
+  </table>
+</main>
+</body>
+</html>

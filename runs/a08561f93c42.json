@@ -1,0 +1,35 @@
+{
+  "run_id": "a08561f93c42",
+  "name": "incident-loop",
+  "budget_usd": 0.15,
+  "cost_usd": 0.18,
+  "latency_ms": 1177.01,
+  "stopped": true,
+  "stop_reason": "budget",
+  "spans": [
+    {
+      "name": "tool.get_customer_churn_risk",
+      "kind": "TOOL",
+      "tokens_in": 1200,
+      "tokens_out": 800,
+      "cost_usd": 0.06,
+      "latency_ms": 1176.27
+    },
+    {
+      "name": "tool.get_customer_churn_risk",
+      "kind": "TOOL",
+      "tokens_in": 1200,
+      "tokens_out": 800,
+      "cost_usd": 0.06,
+      "latency_ms": 0.01
+    },
+    {
+      "name": "tool.get_customer_churn_risk",
+      "kind": "TOOL",
+      "tokens_in": 1200,
+      "tokens_out": 800,
+      "cost_usd": 0.06,
+      "latency_ms": 0.0
+    }
+  ]
+}

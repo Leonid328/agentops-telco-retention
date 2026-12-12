@@ -1,0 +1,19 @@
+{
+  "run_id": "06660b7e0331",
+  "name": "2003-RFDDX",
+  "budget_usd": 0.5,
+  "cost_usd": 0.0066,
+  "latency_ms": 2.54,
+  "stopped": false,
+  "stop_reason": "",
+  "spans": [
+    {
+      "name": "agent.plan",
+      "kind": "AGENT",
+      "tokens_in": 180,
+      "tokens_out": 40,
+      "cost_usd": 0.0066,
+      "latency_ms": 0.0
+    }
+  ]
+}

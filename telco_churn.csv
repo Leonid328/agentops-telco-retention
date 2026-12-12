@@ -1,0 +1,1201 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn,RecordDate
+6292-BWHBV,Female,1,No,Yes,25,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,156.03,3795.24,No,2023-01-01
+2003-RFDDX,Female,0,No,No,21,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),116.6,2404.18,Yes,2023-01-01
+7746-OBMGT,Male,0,Yes,Yes,39,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,129.96,4980.68,Yes,2023-01-02
+2715-BEJTO,Male,0,No,No,17,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),129.71,2177.94,Yes,2023-01-02
+5567-RTYWT,Male,1,Yes,Yes,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,40.01,780.45,Yes,2023-01-02
+8005-SENSD,Male,0,No,No,39,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,151.67,5939.24,Yes,2023-01-02
+3336-FHUSZ,Male,0,Yes,No,15,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,112.0,1702.89,Yes,2023-01-03
+3881-ZGWOE,Female,0,Yes,Yes,38,Yes,Yes,DSL,No,No,Yes,No,No,Yes,One year,No,Electronic check,113.1,4216.55,Yes,2023-01-04
+2886-PTCCK,Female,0,Yes,No,26,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,No,Mailed check,140.27,3702.31,Yes,2023-01-06
+6986-KIHMJ,Female,0,Yes,No,63,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,114.3,7231.54,Yes,2023-01-07
+7325-HQLTR,Female,1,Yes,No,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,47.89,1415.81,Yes,2023-01-07
+2899-DTHIS,Female,1,No,Yes,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,45.86,2335.37,No,2023-01-08
+4107-WDSSF,Female,0,Yes,Yes,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),134.16,534.47,Yes,2023-01-08
+7009-RXSRC,Male,0,Yes,Yes,9,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,22.58,199.29,Yes,2023-01-09
+3699-SXTCF,Female,0,No,No,21,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,139.9,3005.93,Yes,2023-01-09
+1312-DUSLK,Male,0,Yes,No,41,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),145.03,5801.65,No,2023-01-10
+1138-DJFAT,Male,0,No,No,44,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),145.35,6340.9,Yes,2023-01-10
+6164-VYRJB,Male,0,No,No,36,Yes,No,DSL,Yes,No,Yes,No,No,Yes,One year,No,Electronic check,110.07,4005.76,Yes,2023-01-10
+1928-EQFCX,Male,1,Yes,No,51,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,No,Mailed check,152.75,7936.94,Yes,2023-01-11
+7517-MDBGO,Male,0,No,No,14,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),148.25,2137.53,Yes,2023-01-11
+1489-MWYOQ,Female,1,Yes,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),43.57,896.01,Yes,2023-01-11
+8984-ULCWT,Female,0,Yes,No,21,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),140.98,2917.11,No,2023-01-12
+9981-GIOMZ,Female,0,Yes,No,24,No,No phone service,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Credit card (automatic),108.22,2613.36,No,2023-01-12
+3620-YPIGE,Female,0,No,Yes,29,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,155.35,4485.45,Yes,2023-01-13
+7958-SHSPH,Female,0,Yes,No,17,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),125.87,2127.5,Yes,2023-01-14
+8031-FSVSN,Male,1,No,No,38,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,128.96,4959.57,Yes,2023-01-14
+9653-NTWCC,Female,0,No,No,16,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,113.38,1783.35,Yes,2023-01-15
+5127-YPZSR,Female,0,Yes,Yes,3,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,No,Credit card (automatic),131.96,405.91,Yes,2023-01-16
+7502-CYLGS,Male,0,Yes,Yes,4,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),152.66,601.57,Yes,2023-01-17
+7407-DNNBG,Male,0,No,Yes,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),44.73,1287.62,Yes,2023-01-17
+8069-NJBNF,Male,0,No,No,23,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Mailed check,158.04,3526.13,No,2023-01-17
+4910-LABTX,Male,0,No,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,34.7,1605.12,Yes,2023-01-17
+8935-CRSAZ,Female,0,No,Yes,13,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,115.32,1518.06,No,2023-01-18
+3545-NKQVR,Male,1,Yes,No,32,No,No phone service,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,115.45,3601.08,Yes,2023-01-18
+9317-YDGOK,Male,0,Yes,No,46,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,143.9,6426.14,Yes,2023-01-19
+9666-GSEHD,Male,0,No,Yes,9,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,138.97,1231.27,Yes,2023-01-20
+2487-DTHPJ,Female,0,Yes,Yes,31,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),148.48,4515.83,Yes,2023-01-20
+5040-FAJQO,Female,0,Yes,No,22,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,115.71,2598.74,Yes,2023-01-20
+6107-HLMVS,Male,1,No,Yes,46,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,173.6,7963.22,Yes,2023-01-21
+2922-CBYOK,Female,0,Yes,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),47.39,916.77,Yes,2023-01-21
+9208-VOLTA,Male,0,Yes,No,50,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,146.01,7423.54,No,2023-01-21
+3845-YQDHG,Female,0,Yes,No,46,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),121.87,5569.8,No,2023-01-22
+1000-QBSKA,Female,0,Yes,Yes,30,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),109.77,3277.06,Yes,2023-01-23
+8905-EVROX,Female,0,Yes,No,15,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,135.29,1977.87,Yes,2023-01-23
+9955-SLPAU,Female,0,Yes,Yes,16,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,149.68,2379.6,Yes,2023-01-24
+6746-CACOC,Male,0,Yes,No,46,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,110.14,5124.82,No,2023-01-24
+5959-JXJAR,Female,0,Yes,No,34,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),127.21,4198.16,Yes,2023-01-25
+7895-JRTYU,Female,0,No,Yes,6,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Mailed check,139.85,829.86,Yes,2023-01-28
+6715-XNNED,Female,0,No,Yes,20,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,142.87,2918.41,Yes,2023-01-29
+6004-SSHXW,Female,1,No,No,45,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,114.06,5225.35,Yes,2023-01-29
+6730-IVGVC,Male,0,No,No,12,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),172.33,2027.96,Yes,2023-01-30
+7597-EHPNC,Female,0,Yes,Yes,29,No,No phone service,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),91.58,2643.48,Yes,2023-01-30
+8135-YAZTX,Male,0,No,No,37,No,No phone service,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),101.4,3724.24,Yes,2023-01-30
+1315-CJOZL,Male,0,No,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,52.71,1682.01,Yes,2023-01-31
+9869-RFDRX,Female,0,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,172.94,1014.71,Yes,2023-01-31
+1721-WABJX,Female,0,Yes,Yes,39,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),172.46,6616.34,Yes,2023-01-31
+3866-CFALJ,Male,0,No,No,9,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,122.32,1087.69,Yes,2023-02-01
+8606-KIRLK,Female,0,Yes,Yes,28,Yes,No,DSL,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),103.2,2803.12,Yes,2023-02-01
+2886-UNHHE,Male,0,No,No,30,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),121.84,3762.31,Yes,2023-02-01
+3656-HJBZF,Female,1,No,No,32,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),120.13,3858.71,Yes,2023-02-02
+3053-SYROH,Male,0,Yes,No,3,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),130.02,401.67,Yes,2023-02-04
+5831-WKQKW,Female,0,No,Yes,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,70.43,2918.39,Yes,2023-02-04
+1258-IPXBX,Female,1,Yes,No,25,Yes,Yes,DSL,No,No,No,Yes,No,Yes,One year,Yes,Mailed check,121.72,2999.4,Yes,2023-02-04
+8226-SHKTD,Male,0,Yes,No,35,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,No,Credit card (automatic),95.85,3339.27,No,2023-02-04
+5611-BOUGS,Male,0,Yes,No,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),55.43,492.09,Yes,2023-02-04
+4493-XDDSV,Male,1,Yes,No,6,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,144.43,872.58,Yes,2023-02-05
+5647-ISXFK,Male,1,Yes,No,2,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),124.97,253.38,No,2023-02-05
+1481-PIKOV,Male,0,No,No,35,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,134.05,4781.93,No,2023-02-05
+2684-LCNKZ,Male,0,No,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),56.81,460.02,Yes,2023-02-06
+2268-ZWOQB,Female,0,Yes,No,62,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,179.65,11013.91,No,2023-02-06
+3406-GURXT,Female,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,164.87,1345.39,Yes,2023-02-07
+3404-PSVCN,Female,0,Yes,Yes,35,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,137.17,4678.97,Yes,2023-02-07
+5441-NPJQD,Female,0,No,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),57.6,583.6,No,2023-02-09
+6407-QBXMG,Female,0,No,No,47,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Electronic check,140.9,6615.38,Yes,2023-02-10
+1087-OYAKY,Female,0,No,Yes,14,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,114.85,1654.1,No,2023-02-10
+6270-ESCXH,Male,0,No,No,35,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,31.48,1104.48,Yes,2023-02-10
+4012-NUEOK,Male,0,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,51.13,1242.41,Yes,2023-02-10
+5303-HOUHW,Female,0,Yes,No,44,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),133.93,5896.65,No,2023-02-11
+2163-RQZCR,Male,0,Yes,No,8,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),172.6,1390.0,Yes,2023-02-12
+5828-ABHPB,Female,0,Yes,No,12,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,164.09,1967.52,Yes,2023-02-12
+4328-JKPVT,Female,0,No,No,42,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,162.6,7030.08,Yes,2023-02-13
+9605-GWGDU,Female,0,Yes,No,26,Yes,No,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),88.46,2299.99,Yes,2023-02-13
+9692-HNLUC,Female,0,No,Yes,31,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,166.52,5107.98,No,2023-02-14
+1894-KFFXU,Male,1,No,No,56,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,127.29,7015.92,Yes,2023-02-15
+1875-RZDSM,Male,0,No,No,26,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,148.63,3825.36,No,2023-02-15
+3509-MHTPE,Female,0,No,Yes,30,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),141.6,4260.27,No,2023-02-16
+7470-DEMRW,Male,0,No,No,34,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),124.93,4230.75,Yes,2023-02-16
+5372-IBHCQ,Female,0,No,No,50,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Bank transfer (automatic),152.2,7426.57,Yes,2023-02-18
+9048-RQVCL,Male,0,Yes,No,32,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),169.46,5460.06,No,2023-02-18
+5170-CIQTM,Male,1,Yes,Yes,22,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,131.79,2979.74,Yes,2023-02-18
+2745-CXUVI,Female,0,No,No,30,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),130.55,3845.65,Yes,2023-02-19
+7492-UOAOX,Male,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,158.69,3348.38,Yes,2023-02-19
+3996-SZMUQ,Female,1,Yes,No,26,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),132.23,3537.09,Yes,2023-02-20
+9631-NKJWI,Female,0,No,No,10,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,160.88,1563.95,Yes,2023-02-20
+6695-QSHAE,Male,0,Yes,Yes,22,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,One year,No,Electronic check,134.47,2906.1,No,2023-02-21
+7759-UGPCY,Male,0,No,Yes,29,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,117.52,3337.29,Yes,2023-02-21
+2511-QOUWW,Female,1,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,52.36,1258.19,Yes,2023-02-21
+1810-CUAAH,Female,0,No,No,23,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),128.58,2966.35,No,2023-02-22
+3996-YBJON,Female,1,No,No,13,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,110.31,1458.69,Yes,2023-02-23
+6464-VTPSP,Female,0,Yes,Yes,23,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),53.12,1198.25,Yes,2023-02-23
+3187-GRVUF,Male,0,No,Yes,15,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,No,Credit card (automatic),137.42,2038.96,Yes,2023-02-23
+3680-JOEZR,Female,0,No,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),60.64,1891.64,Yes,2023-02-24
+9369-TBFDT,Female,1,No,No,16,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),162.74,2544.7,No,2023-02-24
+1497-WYECS,Female,0,Yes,No,30,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,110.68,3403.96,No,2023-02-24
+9831-OINGI,Male,0,No,No,25,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),167.76,4204.99,Yes,2023-02-25
+3930-ZNJRD,Female,0,No,Yes,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),30.93,318.06,Yes,2023-02-25
+8257-GZFTC,Female,0,Yes,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),42.76,673.86,No,2023-02-27
+9114-LPKBY,Female,1,No,Yes,17,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,135.47,2272.56,Yes,2023-02-27
+6785-RKFAS,Male,0,Yes,Yes,15,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,170.32,2630.96,Yes,2023-02-28
+6506-EIJCC,Female,0,Yes,No,54,No,No phone service,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,85.58,4550.12,Yes,2023-02-28
+4017-GDGFN,Male,0,No,No,27,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),127.38,3503.56,No,2023-03-01
+7804-VGORC,Male,0,Yes,Yes,16,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,149.39,2430.36,Yes,2023-03-03
+3497-CFEOD,Female,0,Yes,No,41,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic),135.89,5618.83,Yes,2023-03-04
+7167-ENGFW,Male,0,Yes,No,24,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,18.5,441.77,Yes,2023-03-04
+6122-ZBTFW,Female,0,No,No,6,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Electronic check,130.99,780.36,Yes,2023-03-05
+8159-VODVN,Female,0,Yes,No,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),67.77,4002.5,Yes,2023-03-06
+8585-CXECI,Male,0,Yes,No,28,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,161.11,4529.53,Yes,2023-03-08
+9593-IHILB,Female,0,Yes,No,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,66.35,1742.58,No,2023-03-08
+7492-FLNRI,Male,1,Yes,No,32,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,162.1,5269.48,Yes,2023-03-08
+3272-FTCCY,Male,0,Yes,Yes,24,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),146.85,3548.2,Yes,2023-03-08
+5143-RWALR,Male,0,Yes,No,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,50.48,2179.92,Yes,2023-03-08
+6884-WDWGS,Female,0,No,No,37,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Credit card (automatic),143.18,5180.24,Yes,2023-03-09
+5247-EDUGX,Female,0,No,No,23,Yes,Yes,DSL,No,No,No,Yes,No,No,One year,No,Electronic check,98.98,2338.42,Yes,2023-03-09
+2056-IWPER,Female,0,No,No,44,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),43.58,1898.64,No,2023-03-09
+2080-MQLUC,Female,0,Yes,Yes,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,50.09,1204.69,Yes,2023-03-10
+9470-XNKRE,Male,0,Yes,No,31,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),133.88,4198.61,Yes,2023-03-11
+4055-IXKGH,Male,0,No,Yes,23,Yes,Yes,DSL,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),111.77,2543.08,No,2023-03-11
+8598-RMSCO,Female,0,Yes,Yes,14,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),162.45,2326.25,Yes,2023-03-11
+4417-JLKFJ,Female,0,No,No,21,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,115.22,2472.98,Yes,2023-03-12
+2380-GPSHY,Male,0,Yes,No,40,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Mailed check,147.53,6004.26,Yes,2023-03-12
+3466-NVKKD,Female,0,Yes,Yes,31,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),160.85,4885.09,No,2023-03-14
+9396-VYJRN,Male,0,Yes,No,30,No,No phone service,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),107.17,3249.94,Yes,2023-03-14
+7465-ARYKP,Male,0,No,Yes,9,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),134.3,1175.55,Yes,2023-03-14
+3367-MZIIZ,Female,0,No,Yes,55,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,153.91,8661.86,Yes,2023-03-15
+2843-QWPHW,Male,0,Yes,Yes,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),50.19,2922.49,Yes,2023-03-16
+5107-DLXRD,Female,0,Yes,No,10,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,122.95,1195.99,Yes,2023-03-16
+9061-COLPC,Female,0,Yes,No,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),60.43,3102.33,Yes,2023-03-17
+8938-VTHFW,Female,0,Yes,Yes,34,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,No,Electronic check,157.42,5254.55,Yes,2023-03-17
+1690-WXDDG,Male,0,No,No,22,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,144.54,3114.94,No,2023-03-17
+1173-ZRMCO,Female,0,Yes,Yes,45,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,128.32,5915.74,Yes,2023-03-18
+6684-GNCGV,Male,1,Yes,No,31,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,No,Mailed check,142.91,4343.36,Yes,2023-03-19
+3053-FZLTC,Male,0,No,No,7,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),107.71,737.79,Yes,2023-03-20
+5965-XELIK,Female,0,Yes,No,61,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,117.84,7170.84,Yes,2023-03-20
+5214-XCCSP,Female,0,No,No,22,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,144.48,3108.34,Yes,2023-03-21
+4139-OZQOU,Female,0,No,No,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),61.78,3815.06,Yes,2023-03-22
+8816-JISOQ,Female,0,No,Yes,24,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),165.53,3883.08,No,2023-03-22
+3688-QLDCE,Male,0,No,No,11,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,27.94,311.37,No,2023-03-23
+9248-ATMUV,Female,0,No,No,37,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),128.54,4714.73,Yes,2023-03-23
+6194-HYCCU,Male,0,No,No,35,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Mailed check,121.94,4194.86,Yes,2023-03-26
+7812-YZJMQ,Female,0,Yes,No,49,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,179.43,8910.95,Yes,2023-03-27
+7068-QSAQK,Male,0,Yes,Yes,44,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,108.02,4810.81,Yes,2023-03-27
+3772-BYESH,Female,0,Yes,No,20,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,173.31,3426.02,Yes,2023-03-28
+7939-JEIRU,Female,0,No,Yes,24,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),154.81,3623.95,No,2023-03-29
+1745-ANJZR,Male,0,No,No,40,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),123.09,4974.05,No,2023-03-29
+3345-JAGEF,Female,0,Yes,No,27,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,55.48,1519.6,No,2023-03-31
+1475-RCNOM,Female,0,Yes,Yes,31,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),159.97,4911.9,No,2023-03-31
+6843-ZOXBT,Male,0,No,No,52,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,104.07,5427.71,No,2023-04-01
+6684-QGGLK,Female,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),70.59,143.18,Yes,2023-04-01
+9294-CBHYU,Female,0,No,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,52.33,1675.57,Yes,2023-04-03
+3674-KNQEO,Female,0,Yes,No,23,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),92.87,2092.41,No,2023-04-03
+6942-FVUBO,Male,0,No,No,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,43.05,377.71,No,2023-04-04
+9849-GHGBO,Female,0,No,No,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,62.06,3109.14,Yes,2023-04-06
+5501-SKYQB,Female,0,Yes,No,25,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Mailed check,99.05,2412.23,Yes,2023-04-07
+6565-LCGWB,Female,0,No,No,32,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,159.06,5238.23,Yes,2023-04-07
+5557-BFQKG,Female,0,Yes,No,17,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Electronic check,132.75,2255.62,Yes,2023-04-08
+8992-JNQKE,Female,0,No,No,26,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),146.67,3810.21,No,2023-04-08
+6490-UKSUF,Female,0,Yes,No,49,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),125.29,6074.46,No,2023-04-09
+7061-OTGTB,Male,0,No,No,21,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),167.46,3476.94,Yes,2023-04-10
+5997-COQOJ,Female,0,No,Yes,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,33.12,1054.52,Yes,2023-04-11
+9966-QTTUE,Female,0,No,No,12,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),135.33,1595.64,No,2023-04-12
+7265-ATZQU,Male,0,No,No,12,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),159.26,1959.35,Yes,2023-04-12
+9264-KCBMK,Female,1,No,Yes,33,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.5,600.85,Yes,2023-04-12
+4394-PVGUU,Female,0,No,No,9,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,Yes,Electronic check,132.62,1198.2,Yes,2023-04-12
+7045-NTVCN,Female,1,Yes,No,16,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),182.05,2843.26,Yes,2023-04-13
+6544-WCDTX,Male,0,No,No,46,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),132.0,6238.72,Yes,2023-04-13
+7230-XUIRN,Male,1,No,No,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,67.08,3095.19,Yes,2023-04-13
+4804-LGGAU,Female,0,Yes,Yes,61,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),133.25,8127.11,No,2023-04-13
+9573-YIUIJ,Male,1,No,No,14,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),133.64,1926.35,No,2023-04-14
+3651-DTAWS,Female,0,Yes,No,20,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,144.49,2879.15,Yes,2023-04-14
+3316-KNDRQ,Male,0,Yes,No,26,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,143.35,3780.78,Yes,2023-04-16
+7102-LTPNQ,Male,0,Yes,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),42.25,1395.9,Yes,2023-04-17
+5287-FFQDR,Female,0,Yes,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,35.1,982.08,No,2023-04-19
+4686-ISSKT,Male,0,Yes,Yes,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),63.05,2762.92,No,2023-04-20
+9053-LWIAN,Male,0,Yes,No,30,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),175.96,5206.5,No,2023-04-20
+1085-JKOBE,Female,0,No,No,1,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic),131.39,129.05,No,2023-04-21
+1597-SWHNK,Female,0,Yes,No,54,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,159.08,8548.19,Yes,2023-04-22
+6528-XFGGL,Male,0,Yes,Yes,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,42.68,476.6,Yes,2023-04-23
+5660-IABVJ,Female,0,No,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),44.12,1510.61,Yes,2023-04-23
+3917-KDSQZ,Female,0,Yes,No,47,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,59.03,2727.16,No,2023-04-23
+7250-QEGZR,Male,0,Yes,Yes,22,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,153.26,3325.05,Yes,2023-04-23
+7370-DYUDI,Male,0,Yes,No,48,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),96.1,4690.39,Yes,2023-04-24
+4093-WXUYJ,Female,1,Yes,Yes,52,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),175.87,9030.33,No,2023-04-26
+2032-RKLCX,Female,1,No,Yes,14,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,145.65,1999.43,Yes,2023-04-26
+2737-OEQFZ,Female,1,No,No,37,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,131.59,4873.01,No,2023-04-27
+7636-QERKT,Male,0,No,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),62.36,1986.34,Yes,2023-04-28
+5583-AJLYW,Male,1,Yes,No,37,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic),114.52,4322.08,No,2023-04-30
+4401-BDQAW,Male,0,Yes,No,56,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,155.05,8881.9,Yes,2023-05-01
+2970-OLJAJ,Male,0,Yes,No,32,Yes,No,DSL,No,No,No,No,No,No,One year,No,Bank transfer (automatic),82.22,2629.48,No,2023-05-01
+2812-JIQFF,Female,0,Yes,No,38,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),106.83,4142.23,No,2023-05-02
+3234-TUWHQ,Male,0,No,No,16,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),165.75,2647.86,Yes,2023-05-02
+1686-XDBCG,Female,0,Yes,No,45,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,144.92,6597.65,No,2023-05-02
+6873-XJZEM,Male,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),174.71,4843.69,Yes,2023-05-03
+6315-WPKTO,Female,0,No,No,43,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),115.24,5037.34,No,2023-05-05
+4989-FQMMP,Male,0,Yes,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),50.88,990.05,Yes,2023-05-05
+7199-YRDHM,Female,0,No,Yes,19,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Credit card (automatic),106.07,2029.31,No,2023-05-05
+6194-QLRIW,Male,0,Yes,No,10,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,153.01,1536.98,Yes,2023-05-05
+6797-YPMSM,Female,0,Yes,Yes,1,Yes,No,DSL,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),98.74,97.32,Yes,2023-05-05
+7909-RLVFB,Male,0,Yes,No,43,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),170.52,7145.31,No,2023-05-06
+1001-GBYXH,Male,1,Yes,Yes,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,53.52,1824.53,No,2023-05-06
+3642-BBITQ,Male,0,No,No,37,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),183.0,6845.56,Yes,2023-05-07
+5230-LKCSW,Male,1,No,No,16,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,126.33,2032.08,Yes,2023-05-08
+7469-FIKSD,Male,0,No,Yes,6,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),176.02,1058.52,No,2023-05-08
+1264-AUKWJ,Male,0,Yes,No,18,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,136.02,2449.64,No,2023-05-08
+1648-NZQHA,Female,0,Yes,Yes,40,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,125.23,4954.36,Yes,2023-05-08
+9611-LBQUA,Female,1,No,No,52,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,136.2,6918.44,Yes,2023-05-08
+1045-KMJKW,Female,0,Yes,No,43,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,181.24,7961.26,Yes,2023-05-09
+2745-SKZPC,Male,0,No,No,30,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Mailed check,113.84,3436.57,Yes,2023-05-09
+8996-IAUTT,Male,0,No,No,48,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,144.72,7128.42,Yes,2023-05-10
+8915-MLQVF,Female,0,Yes,Yes,23,No,No phone service,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),118.87,2653.21,Yes,2023-05-10
+4047-PKEKQ,Male,0,Yes,No,17,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Electronic check,140.95,2431.88,No,2023-05-11
+2594-FRSSG,Male,0,No,No,31,No,No phone service,DSL,Yes,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),88.84,2799.17,No,2023-05-12
+3930-LWVUC,Male,1,No,Yes,47,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,127.15,5871.49,Yes,2023-05-13
+7241-SILAR,Female,0,Yes,No,13,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),187.5,2417.08,No,2023-05-13
+5528-URRUG,Female,0,No,No,12,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.5,227.81,No,2023-05-14
+3518-JOPFE,Female,0,Yes,Yes,51,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),113.41,5622.72,Yes,2023-05-15
+6777-OLLPZ,Male,0,No,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),45.55,1151.98,No,2023-05-15
+1723-ZMZHJ,Male,0,Yes,No,5,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.33,109.25,Yes,2023-05-16
+7975-DVFAP,Male,0,Yes,Yes,28,Yes,No,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,88.55,2539.75,No,2023-05-16
+1938-QAJSH,Female,0,Yes,No,21,No,No phone service,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,75.45,1622.32,Yes,2023-05-17
+7014-LUNTW,Female,0,Yes,No,16,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,160.47,2536.04,Yes,2023-05-18
+1307-SPBTO,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,53.22,1140.15,Yes,2023-05-18
+8623-GVLLP,Female,0,No,Yes,29,Yes,No,DSL,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),93.02,2706.33,No,2023-05-18
+1567-RECFV,Male,0,Yes,No,18,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,110.73,2006.93,Yes,2023-05-19
+3384-STWKK,Female,0,No,Yes,15,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),26.73,391.77,Yes,2023-05-19
+6581-GDPTU,Female,0,No,Yes,45,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,50.32,2268.71,No,2023-05-20
+2710-XRZLK,Male,1,Yes,No,52,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),169.68,8745.4,No,2023-05-20
+6025-FOFQJ,Female,1,No,Yes,37,No,No phone service,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,95.85,3601.38,Yes,2023-05-20
+3744-KGVKU,Male,0,No,No,15,No,No phone service,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),95.91,1446.73,Yes,2023-05-20
+1542-TUURW,Male,1,Yes,No,36,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),161.0,5967.36,Yes,2023-05-20
+8436-KONFE,Male,0,Yes,Yes,8,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),141.87,1128.39,Yes,2023-05-21
+9948-OAAMJ,Female,0,No,No,10,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),135.93,1376.6,Yes,2023-05-21
+7878-QQBVM,Male,0,No,No,13,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,152.21,1955.12,Yes,2023-05-21
+5200-WNUTS,Male,0,No,No,38,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,One year,Yes,Mailed check,162.91,6081.87,Yes,2023-05-22
+5742-OBVVH,Male,1,Yes,No,40,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),149.69,5879.56,No,2023-05-23
+3370-HPPYL,Male,0,Yes,No,18,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),111.42,2041.33,Yes,2023-05-23
+7509-YRGZF,Female,0,Yes,Yes,59,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),125.01,7494.68,Yes,2023-05-24
+6332-SYPYY,Female,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),193.97,5113.65,Yes,2023-05-24
+2354-AJGUW,Male,1,No,No,43,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),140.44,6157.61,Yes,2023-05-24
+1148-UMVWI,Male,1,No,Yes,33,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,163.27,5417.32,Yes,2023-05-25
+9070-FKIFW,Male,1,No,No,32,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,60.65,1893.22,Yes,2023-05-25
+5868-AHBTG,Male,0,Yes,No,7,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),143.28,1004.53,Yes,2023-05-25
+4370-JRNRA,Male,0,No,No,32,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),125.54,3989.48,Yes,2023-05-26
+6587-LWIDH,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,153.19,4097.36,Yes,2023-05-27
+7675-BGJSB,Male,0,No,No,14,No,No phone service,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),85.65,1216.13,Yes,2023-05-27
+4358-ZIVGJ,Female,0,Yes,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,52.98,1932.36,No,2023-05-28
+4082-UPRFF,Female,0,No,No,15,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),120.13,1813.08,No,2023-05-28
+5998-TLVWJ,Male,0,Yes,No,22,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),125.41,2797.16,Yes,2023-05-29
+2369-NLRCN,Female,0,Yes,No,26,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),172.02,4544.2,Yes,2023-05-31
+9005-HPETU,Female,0,Yes,No,35,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,98.19,3340.56,Yes,2023-06-01
+7968-LMWAW,Female,0,No,No,44,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,154.94,6747.93,Yes,2023-06-03
+9187-MTPRX,Male,0,No,No,12,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,191.47,2326.0,Yes,2023-06-03
+1303-HVMPX,Male,1,Yes,No,37,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,113.38,4180.67,Yes,2023-06-03
+3429-SCOGQ,Male,0,Yes,No,9,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),169.53,1559.02,Yes,2023-06-03
+3406-BGEYP,Male,0,No,No,60,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),188.48,11060.95,Yes,2023-06-03
+7674-CFSXI,Female,0,Yes,Yes,22,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Two year,No,Electronic check,101.21,2269.47,Yes,2023-06-04
+9221-FBLZK,Male,0,Yes,No,26,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),131.49,3370.72,Yes,2023-06-05
+3783-SIAXR,Female,0,Yes,No,10,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,169.68,1698.64,Yes,2023-06-06
+3262-WRTLS,Female,0,Yes,No,38,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Mailed check,157.28,5920.83,No,2023-06-08
+7518-FOBUM,Male,1,Yes,No,38,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Electronic check,104.77,4044.39,Yes,2023-06-09
+7834-AYBKQ,Male,0,Yes,No,27,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,One year,No,Mailed check,147.45,3935.29,No,2023-06-11
+9384-WUAYX,Male,1,No,No,45,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,127.57,5815.47,Yes,2023-06-11
+1462-SJODY,Male,0,Yes,No,27,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,135.99,3724.19,Yes,2023-06-13
+8877-VBVVS,Male,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),143.42,574.86,Yes,2023-06-13
+8424-IGTPS,Male,1,No,No,32,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,192.18,6075.21,Yes,2023-06-13
+1535-IQNUR,Male,0,Yes,Yes,24,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),151.85,3640.86,Yes,2023-06-13
+6764-KSOIS,Female,0,No,No,13,Yes,No,DSL,No,No,No,No,Yes,No,Two year,No,Credit card (automatic),100.04,1316.01,No,2023-06-14
+7296-YKRHZ,Male,0,Yes,No,28,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,168.06,4587.11,Yes,2023-06-15
+1152-DDKZF,Female,0,Yes,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),57.75,1470.27,No,2023-06-15
+3598-VRQFS,Female,0,Yes,Yes,40,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),112.91,4473.69,Yes,2023-06-15
+9248-ABLQD,Male,0,No,No,20,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,147.73,2894.08,No,2023-06-15
+4700-XRRSX,Female,0,Yes,Yes,24,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Mailed check,156.84,3684.52,No,2023-06-17
+1840-KITLQ,Male,1,No,No,25,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),169.29,4146.45,Yes,2023-06-17
+2064-MWEUN,Female,0,Yes,No,17,No,No phone service,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),123.02,2132.97,Yes,2023-06-19
+5493-YHJOE,Female,0,No,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,58.2,2831.43,Yes,2023-06-19
+1310-HFVVP,Male,0,No,No,29,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,136.35,4057.63,Yes,2023-06-19
+1078-GYBDO,Male,1,Yes,Yes,11,No,No phone service,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Electronic check,111.71,1250.08,Yes,2023-06-19
+9941-YUGRT,Female,0,No,Yes,9,Yes,No,DSL,No,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic),111.0,984.58,No,2023-06-19
+7998-BXQEH,Female,0,Yes,No,26,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,167.96,4388.18,Yes,2023-06-19
+4608-ASBBA,Female,0,No,No,25,No,No phone service,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,121.62,2953.12,Yes,2023-06-19
+7817-URERJ,Male,0,No,No,45,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),123.6,5432.0,No,2023-06-19
+7176-UIPOI,Female,0,Yes,Yes,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),49.21,2543.4,Yes,2023-06-20
+4308-WCIQS,Female,0,No,No,31,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,159.07,4917.47,Yes,2023-06-20
+4046-JBRJU,Male,0,Yes,No,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,35.14,1324.29,Yes,2023-06-21
+5411-UVFYO,Female,0,Yes,No,5,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),105.99,535.79,Yes,2023-06-21
+1076-BJFGX,Male,0,Yes,Yes,10,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,No,Electronic check,94.04,951.14,Yes,2023-06-22
+9361-HENBC,Male,0,Yes,No,21,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,No,Mailed check,113.02,2352.26,No,2023-06-22
+1039-VLEVG,Female,1,Yes,No,13,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,159.01,2061.36,Yes,2023-06-23
+5903-WGAGO,Male,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,65.26,971.35,Yes,2023-06-23
+7114-BQYXR,Male,0,Yes,No,54,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),154.66,8105.67,No,2023-06-23
+2823-HMITF,Female,0,No,No,28,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Two year,No,Credit card (automatic),119.27,3403.71,Yes,2023-06-23
+6243-OCEEG,Male,0,No,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),46.17,2612.45,No,2023-06-24
+2929-MWPYB,Male,0,Yes,No,24,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,151.93,3665.04,Yes,2023-06-24
+7653-HBBLM,Female,0,No,No,34,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),103.83,3526.61,No,2023-06-25
+6187-OLJFS,Female,0,Yes,No,9,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Credit card (automatic),131.25,1157.24,Yes,2023-06-25
+8559-NCPIX,Female,0,No,No,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),63.9,2762.66,No,2023-06-29
+5236-ISZHE,Male,0,Yes,No,12,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),144.94,1710.52,No,2023-06-29
+5024-UIEHV,Female,0,No,No,53,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),184.63,9581.49,No,2023-06-30
+6225-LNAPD,Male,1,No,No,43,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,146.79,6306.71,No,2023-07-01
+7000-NYKVR,Male,1,No,Yes,37,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Credit card (automatic),155.18,5627.7,No,2023-07-01
+9924-CLPAH,Male,0,Yes,No,23,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Mailed check,156.52,3599.18,No,2023-07-01
+8189-SFDCI,Female,0,Yes,No,3,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,124.24,368.32,Yes,2023-07-01
+7868-PYXGB,Female,0,No,Yes,46,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),119.02,5347.74,No,2023-07-02
+8620-WUICL,Male,0,No,No,30,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),133.18,4104.25,Yes,2023-07-03
+8068-SEQPR,Male,0,Yes,No,14,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),142.61,2002.62,Yes,2023-07-03
+6042-HOTCI,Male,0,No,Yes,18,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,146.42,2601.03,No,2023-07-04
+6952-NTEAW,Female,0,Yes,No,46,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),152.06,6816.41,Yes,2023-07-04
+2759-JREHJ,Male,0,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),32.89,1508.87,Yes,2023-07-05
+8851-BLBCJ,Male,0,No,No,45,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),136.87,6059.9,Yes,2023-07-05
+6341-KEFBA,Male,0,No,Yes,6,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),89.97,526.1,Yes,2023-07-07
+1316-XUCYL,Male,0,No,No,10,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,131.28,1279.04,Yes,2023-07-11
+3323-HXCMJ,Male,0,Yes,Yes,29,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,172.77,5138.75,Yes,2023-07-11
+7082-SOIQK,Male,0,No,No,53,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),138.8,7376.08,Yes,2023-07-12
+2645-THFDN,Male,0,No,No,35,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),165.7,5949.42,No,2023-07-12
+2877-KEGDE,Female,0,Yes,Yes,60,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check,125.51,7597.62,No,2023-07-12
+9377-WWEJW,Male,0,Yes,No,34,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),135.92,4727.62,Yes,2023-07-13
+3903-REVCR,Female,1,Yes,No,23,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),157.59,3620.86,Yes,2023-07-15
+1686-RZMJG,Male,1,Yes,Yes,35,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,182.84,6445.19,No,2023-07-15
+7977-NTCEL,Male,0,Yes,No,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,55.97,1497.75,No,2023-07-15
+5162-LSYUW,Male,1,No,No,32,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,Yes,Mailed check,106.26,3308.27,No,2023-07-16
+6972-XYIJY,Female,0,Yes,No,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,59.02,1622.39,Yes,2023-07-16
+5285-QSBDH,Male,0,No,No,22,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,139.85,3091.92,Yes,2023-07-17
+8249-HUZLX,Female,0,No,No,32,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),152.15,4852.51,No,2023-07-19
+6183-WECIZ,Male,0,Yes,No,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),61.44,1762.29,Yes,2023-07-19
+7856-ILKXE,Female,0,Yes,No,12,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),99.38,1210.87,Yes,2023-07-19
+8951-UBAUL,Female,0,Yes,No,48,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),170.24,8158.03,No,2023-07-19
+2281-ZYHFD,Female,0,Yes,No,22,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),65.16,1447.61,Yes,2023-07-20
+6180-NLKGU,Male,0,Yes,Yes,22,No,No phone service,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,87.73,1912.25,Yes,2023-07-21
+8184-TQPCB,Male,0,Yes,No,52,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),139.21,7124.58,Yes,2023-07-21
+3800-ROPBK,Male,0,Yes,No,40,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,123.82,4928.41,No,2023-07-21
+7431-PJVQV,Female,0,Yes,No,17,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),169.39,2903.66,Yes,2023-07-22
+5534-BAGMT,Female,0,No,No,54,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,One year,No,Electronic check,125.3,6682.21,Yes,2023-07-22
+5911-MAICK,Female,0,Yes,Yes,21,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Mailed check,146.02,3126.82,No,2023-07-23
+4955-ZWWLF,Female,0,Yes,No,11,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),152.83,1650.14,No,2023-07-24
+9875-KLGCI,Male,1,Yes,Yes,39,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Mailed check,164.7,6472.16,No,2023-07-24
+9550-MPOWK,Male,1,Yes,No,52,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,121.6,6441.09,Yes,2023-07-24
+3683-ZCAIR,Male,0,Yes,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),52.96,1796.31,Yes,2023-07-24
+9399-QBBST,Male,0,No,No,24,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),144.87,3428.44,No,2023-07-26
+5912-LZAOV,Male,0,Yes,Yes,15,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,135.74,1990.38,Yes,2023-07-27
+3703-LYBCW,Female,0,No,No,23,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),140.39,3164.66,Yes,2023-07-27
+3784-POFKN,Female,1,No,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),69.3,3416.82,No,2023-07-27
+4222-LYULS,Male,0,No,No,44,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),178.56,7871.19,No,2023-07-27
+4810-NWJTY,Female,0,No,No,11,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),151.14,1643.56,Yes,2023-07-28
+5382-LDBYW,Female,0,Yes,No,35,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),56.47,1955.0,Yes,2023-07-28
+3187-KIHRW,Female,1,Yes,No,36,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Credit card (automatic),126.8,4454.1,Yes,2023-07-28
+3479-BEIGO,Female,0,No,No,21,Yes,No,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,111.78,2364.43,No,2023-07-29
+8358-DRBCE,Female,0,Yes,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,56.2,2046.57,Yes,2023-07-29
+2776-LSESS,Female,0,No,No,22,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),97.18,2100.99,Yes,2023-07-29
+5380-NKBJL,Male,0,Yes,Yes,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),31.85,751.81,Yes,2023-07-29
+5029-EAVXA,Female,0,No,No,39,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),158.47,6261.48,Yes,2023-07-30
+2048-VPGIO,Female,0,No,No,15,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,38.4,558.98,Yes,2023-07-30
+4380-MSSLK,Male,0,No,No,46,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,114.76,5383.35,Yes,2023-07-30
+1265-ZHMWE,Female,1,Yes,No,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),49.45,2316.31,Yes,2023-07-30
+3221-ZUXZW,Male,0,Yes,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),53.29,1091.39,No,2023-07-31
+6616-ZMPOE,Female,1,No,No,34,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),155.32,5393.3,Yes,2023-08-01
+1953-BABVP,Male,0,Yes,No,16,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,One year,No,Credit card (automatic),143.41,2337.49,Yes,2023-08-02
+9639-NVOZI,Male,0,No,No,40,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),132.72,5399.77,Yes,2023-08-02
+1043-AYWJT,Male,1,Yes,No,23,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,147.24,3336.15,Yes,2023-08-02
+7853-OUJXN,Female,0,No,Yes,31,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),191.88,5960.55,No,2023-08-03
+5291-ELSOC,Female,0,No,Yes,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,42.12,939.9,Yes,2023-08-04
+3525-DMLUI,Male,0,Yes,No,35,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,186.36,6580.2,No,2023-08-05
+9308-BOXNR,Female,0,Yes,No,27,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),106.67,2831.34,No,2023-08-05
+7296-YLYAF,Female,1,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,46.15,370.35,Yes,2023-08-07
+3558-AZYKJ,Female,1,No,No,30,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,145.31,4235.59,No,2023-08-08
+1841-GDQCJ,Female,0,No,No,47,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,167.07,7713.16,Yes,2023-08-09
+9701-KVSCM,Female,0,Yes,No,29,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,115.15,3393.17,Yes,2023-08-10
+7579-NRNPY,Male,1,Yes,No,29,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Mailed check,128.28,3631.75,No,2023-08-10
+7948-XOERD,Male,0,Yes,No,40,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),181.68,7413.33,No,2023-08-10
+5435-NOGJI,Male,0,No,No,26,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,No,Bank transfer (automatic),150.54,3905.42,Yes,2023-08-12
+7763-JMPWD,Female,1,Yes,No,30,No,No phone service,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,129.64,3839.51,Yes,2023-08-12
+6715-XKKZI,Male,0,Yes,No,47,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),146.92,7061.06,Yes,2023-08-14
+7658-FLEEF,Male,0,No,Yes,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,56.2,2246.15,Yes,2023-08-14
+2653-APVUO,Female,0,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,47.06,2856.15,Yes,2023-08-17
+8173-UZTZU,Female,0,Yes,No,7,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),56.74,401.22,Yes,2023-08-18
+7837-BCXDQ,Male,0,No,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),49.21,1486.61,Yes,2023-08-19
+5037-KCZXL,Female,1,No,Yes,38,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),110.49,4190.38,No,2023-08-20
+7609-AFZFA,Female,0,Yes,No,22,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,120.23,2684.75,Yes,2023-08-20
+1158-MRJFL,Male,0,Yes,No,6,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,162.77,981.16,Yes,2023-08-21
+1732-PJCLN,Male,0,No,Yes,28,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),106.92,3057.97,Yes,2023-08-21
+7934-LNZMC,Male,0,No,Yes,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,29.59,1407.88,Yes,2023-08-21
+7024-JIXGC,Male,0,Yes,No,29,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,178.15,5047.93,Yes,2023-08-22
+1599-GXKZQ,Female,0,Yes,Yes,17,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,No,Electronic check,116.81,1951.76,Yes,2023-08-22
+8548-MNANP,Female,0,No,No,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),64.33,1646.52,Yes,2023-08-23
+9136-ZFRHD,Male,0,No,Yes,38,Yes,No,DSL,Yes,No,No,No,No,Yes,One year,No,Credit card (automatic),108.14,4175.62,No,2023-08-23
+9055-RTWJI,Female,0,Yes,No,22,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,105.38,2271.97,No,2023-08-24
+4328-AGNAF,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,142.58,4223.35,No,2023-08-24
+7439-PSDFI,Female,0,No,Yes,11,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),141.21,1590.01,No,2023-08-25
+1268-CSYRD,Female,0,Yes,Yes,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,52.44,2638.41,No,2023-08-25
+8906-YJPHB,Male,1,Yes,No,39,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),151.99,5790.19,No,2023-08-25
+2194-LJQAE,Male,0,Yes,No,20,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,No,Electronic check,107.59,2119.59,Yes,2023-08-26
+2376-YNMVH,Female,0,Yes,No,34,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,146.68,4958.16,No,2023-08-27
+3685-JTHZR,Female,0,Yes,No,42,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,One year,No,Mailed check,162.57,6994.25,Yes,2023-08-29
+5508-KSCKL,Female,0,No,No,32,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),142.17,4674.76,No,2023-08-29
+2746-UFUSM,Female,0,Yes,Yes,26,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,171.73,4532.21,Yes,2023-08-29
+4765-ROZPR,Female,0,Yes,No,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),55.78,2119.76,No,2023-08-29
+6120-AVZHS,Male,0,No,No,46,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),147.38,6908.74,Yes,2023-08-30
+3458-XAPVN,Male,0,Yes,No,15,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),155.15,2279.82,Yes,2023-08-31
+5796-CGOVZ,Male,0,No,No,34,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,No,Electronic check,111.23,3888.07,Yes,2023-08-31
+5225-HQFWW,Female,0,Yes,No,12,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,151.41,1848.47,Yes,2023-09-01
+8141-WJXCA,Male,0,Yes,No,12,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),169.51,1997.89,Yes,2023-09-01
+7358-MLBZI,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),164.34,3454.84,Yes,2023-09-02
+5558-EXAKZ,Female,0,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,47.29,1057.12,No,2023-09-03
+1569-VGCVW,Male,0,No,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,39.07,692.52,No,2023-09-03
+1119-SSTGT,Male,0,Yes,No,16,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),139.92,2226.02,No,2023-09-03
+9759-QMYJH,Male,0,No,No,40,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,171.44,6950.82,Yes,2023-09-04
+4552-YQSDW,Male,0,No,No,47,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),147.04,6727.14,Yes,2023-09-05
+7483-IQUII,Male,0,Yes,No,46,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,131.22,5904.11,Yes,2023-09-06
+1782-PNDSS,Female,0,Yes,Yes,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),48.18,725.36,Yes,2023-09-06
+1976-JSPNK,Male,0,No,No,16,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),137.63,2240.46,Yes,2023-09-07
+7358-TQNMM,Male,0,No,No,30,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),127.02,3836.87,Yes,2023-09-08
+4407-DZZKF,Male,0,Yes,Yes,37,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),133.08,4890.46,Yes,2023-09-08
+6828-CUFWI,Male,1,Yes,No,47,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),46.08,2119.17,No,2023-09-08
+7051-SIDOU,Male,1,No,No,30,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),139.39,4136.12,Yes,2023-09-08
+3200-GXTEH,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),47.63,1026.14,Yes,2023-09-08
+1348-YDMAK,Female,0,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),55.96,452.91,Yes,2023-09-09
+9841-AFJTT,Male,0,Yes,No,27,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),51.55,1362.59,Yes,2023-09-09
+1340-WMLOZ,Male,0,Yes,No,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,51.92,2016.04,Yes,2023-09-09
+7966-YPFUC,Female,0,Yes,No,13,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,92.28,1167.03,Yes,2023-09-09
+5599-OVMDG,Female,0,Yes,No,22,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),170.33,3742.68,Yes,2023-09-09
+2252-SXWQV,Male,0,No,No,54,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),176.7,9765.82,Yes,2023-09-10
+1819-RXXLB,Female,0,Yes,No,46,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),153.37,7019.43,No,2023-09-11
+5482-AOKBT,Male,0,Yes,No,33,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),148.68,5016.26,No,2023-09-12
+6027-KDAKD,Female,0,Yes,No,53,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,131.64,6921.5,Yes,2023-09-12
+6308-HYHON,Male,0,No,No,13,No,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Electronic check,127.43,1669.04,No,2023-09-13
+5351-BJDEO,Female,0,Yes,No,7,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),132.4,934.3,Yes,2023-09-13
+9748-NHCFU,Female,0,No,No,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,37.08,2165.77,Yes,2023-09-13
+7275-LOJQB,Male,0,No,No,58,No,No phone service,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,101.55,5825.85,Yes,2023-09-14
+6259-LMUBU,Male,0,No,No,63,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),159.38,10096.62,Yes,2023-09-15
+9494-DKIWP,Female,0,No,No,35,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic),148.38,5169.4,Yes,2023-09-16
+5822-MVLYX,Male,0,Yes,Yes,34,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),127.98,4311.78,Yes,2023-09-18
+7526-BMMBA,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Mailed check,141.66,2993.12,Yes,2023-09-19
+3550-LSLDM,Male,0,No,No,36,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),120.9,4432.76,No,2023-09-20
+6785-NAVGC,Female,0,No,No,27,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),161.39,4286.92,Yes,2023-09-21
+7046-MNLTI,Female,0,No,No,37,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,184.46,6785.87,Yes,2023-09-22
+4398-IZOTG,Female,0,Yes,No,16,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,148.93,2427.33,Yes,2023-09-23
+1109-MVJHY,Male,0,No,Yes,44,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),51.75,2282.44,No,2023-09-23
+4653-XMKZO,Male,0,No,No,29,No,No phone service,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Mailed check,116.16,3440.41,Yes,2023-09-23
+5998-KRPXR,Female,0,Yes,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),44.69,1183.33,No,2023-09-23
+8206-REUDP,Female,0,Yes,No,44,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,182.57,8097.62,Yes,2023-09-24
+4640-JBZOL,Male,0,Yes,No,58,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,167.04,9730.52,Yes,2023-09-24
+1686-OBMKG,Male,0,No,Yes,33,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,135.94,4397.26,Yes,2023-09-25
+3614-HZGOB,Male,0,Yes,No,45,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Credit card (automatic),156.64,6952.42,No,2023-09-26
+3213-ZSEPQ,Male,1,No,No,29,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),142.08,4227.83,No,2023-09-26
+3288-AFCSK,Male,0,No,No,20,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),85.64,1715.91,Yes,2023-09-26
+9370-FVFAT,Male,0,Yes,Yes,40,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),134.85,5546.65,Yes,2023-09-27
+7360-WRJMN,Male,0,No,No,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,52.89,473.13,Yes,2023-09-27
+8871-ILPUS,Male,0,No,Yes,45,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),175.28,7959.54,No,2023-09-28
+1520-PUGXK,Male,0,Yes,No,5,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,139.26,714.26,Yes,2023-09-29
+8885-UUCJW,Male,0,No,Yes,37,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),164.66,6159.82,No,2023-09-30
+2424-YKICC,Male,0,No,No,18,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),189.88,3362.22,No,2023-10-01
+9682-XQZAY,Female,0,No,No,25,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),151.45,3812.06,No,2023-10-02
+8865-UAFGG,Female,0,No,No,11,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),173.12,1873.33,No,2023-10-02
+8086-ZSDDL,Female,1,Yes,No,44,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,141.49,6096.59,No,2023-10-03
+8875-IARXV,Male,0,No,No,33,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),109.56,3704.5,Yes,2023-10-04
+8533-MNLPY,Male,0,No,Yes,30,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,135.35,3962.16,Yes,2023-10-04
+9323-CITPI,Female,0,No,No,28,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),168.11,4740.5,No,2023-10-05
+3826-BWIGH,Male,0,No,Yes,43,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,153.28,6610.6,Yes,2023-10-06
+5885-GDAQT,Female,0,Yes,No,37,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Mailed check,140.98,5279.06,No,2023-10-07
+9393-PMHDW,Male,1,Yes,No,66,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,183.56,11971.42,Yes,2023-10-09
+7219-FOUJX,Female,1,Yes,No,31,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),155.88,4758.73,Yes,2023-10-10
+9236-USNHU,Female,0,Yes,Yes,42,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),179.79,7454.9,No,2023-10-11
+3376-PVVTK,Female,1,Yes,No,45,Yes,No,DSL,Yes,No,Yes,No,No,Yes,One year,No,Credit card (automatic),117.09,5219.37,Yes,2023-10-12
+1264-CWPIQ,Male,0,No,Yes,25,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,121.86,3032.06,Yes,2023-10-12
+5518-FBSCT,Male,0,No,Yes,14,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Mailed check,137.44,1976.83,No,2023-10-13
+9483-JYKDF,Male,0,No,No,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),45.67,2595.66,Yes,2023-10-13
+8119-IULZD,Female,0,Yes,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),49.18,1018.25,Yes,2023-10-13
+7157-PWRBC,Female,0,No,No,8,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),144.49,1155.08,Yes,2023-10-14
+6199-UVHNH,Female,0,Yes,No,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),45.91,2467.53,Yes,2023-10-14
+3793-ORORO,Female,0,No,No,46,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,120.69,5477.57,Yes,2023-10-15
+6002-PKYPT,Female,0,Yes,No,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),41.33,2185.98,No,2023-10-16
+2800-XADRQ,Female,0,Yes,Yes,16,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,125.7,1978.18,Yes,2023-10-16
+6733-SVBTR,Male,1,Yes,No,64,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),188.27,12194.32,Yes,2023-10-16
+5447-KKNMF,Male,0,No,Yes,30,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),135.39,4174.24,Yes,2023-10-16
+8961-JZOQD,Female,0,No,No,16,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,118.27,1850.71,No,2023-10-18
+7571-OJFXH,Female,0,Yes,No,12,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,60.18,713.03,Yes,2023-10-18
+9306-JLMYK,Female,0,No,Yes,11,No,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),132.43,1414.1,Yes,2023-10-19
+5215-SAIHR,Female,0,Yes,No,42,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,21.21,872.78,Yes,2023-10-19
+4044-BBWKY,Female,0,No,No,47,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),173.8,7951.42,No,2023-10-20
+3825-YGVDV,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),153.18,3192.07,Yes,2023-10-20
+6626-ZCQBS,Male,0,No,Yes,11,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),159.28,1746.88,No,2023-10-21
+7701-BUGIK,Female,0,Yes,No,37,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,144.23,5269.57,Yes,2023-10-22
+5742-WAOCZ,Female,0,Yes,No,29,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),121.04,3444.09,No,2023-10-22
+8576-LAGFP,Male,0,Yes,No,15,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),121.75,1838.25,Yes,2023-10-22
+7248-OOZHZ,Male,1,No,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),42.38,1211.8,Yes,2023-10-22
+4243-DCGUL,Female,0,Yes,Yes,32,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,One year,No,Mailed check,164.32,5252.62,No,2023-10-23
+1511-RBCTY,Male,0,No,No,31,No,No phone service,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,149.15,4506.53,Yes,2023-10-25
+6681-LLESM,Male,0,Yes,No,30,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,151.34,4538.78,No,2023-10-25
+2084-ETIIR,Female,0,Yes,Yes,2,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),167.53,329.22,Yes,2023-10-25
+1585-HQBBG,Female,1,Yes,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),38.84,2008.62,No,2023-10-26
+5978-CGOKP,Male,0,No,Yes,26,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),122.94,3129.65,No,2023-10-27
+3213-ICFFU,Male,0,No,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),50.95,952.77,No,2023-10-30
+7348-PXYFO,Male,1,Yes,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,56.37,1678.63,No,2023-10-30
+5924-AKONR,Female,0,Yes,No,43,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),145.83,6302.7,No,2023-11-01
+2294-JLGMF,Female,0,No,No,50,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,163.68,7959.14,Yes,2023-11-01
+1553-WTOFD,Male,0,No,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,44.93,1858.94,Yes,2023-11-01
+5140-FEUWW,Female,0,Yes,No,42,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),126.25,5188.75,Yes,2023-11-02
+9340-KOTSD,Male,1,Yes,Yes,28,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),111.4,3149.62,Yes,2023-11-02
+1428-ZISWY,Male,0,No,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),36.04,658.01,No,2023-11-04
+4463-XROHY,Male,0,No,No,32,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,173.78,5570.36,Yes,2023-11-04
+4409-HFURZ,Female,0,Yes,Yes,18,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),18.5,333.15,No,2023-11-05
+2970-CSLXO,Female,0,Yes,No,47,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),146.55,6828.45,Yes,2023-11-05
+6289-WSFCS,Female,0,Yes,Yes,5,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Electronic check,142.6,726.92,Yes,2023-11-05
+6854-ZNTSW,Male,1,Yes,No,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,31.34,438.88,No,2023-11-06
+9456-RDSLS,Male,0,Yes,No,20,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,125.86,2557.9,Yes,2023-11-06
+8073-SKIJJ,Female,0,No,No,32,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,One year,No,Electronic check,147.48,4657.69,Yes,2023-11-08
+8752-YGRKK,Male,0,No,Yes,51,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),148.37,7376.51,Yes,2023-11-10
+8326-FRIOX,Female,1,Yes,No,8,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,140.03,1122.34,Yes,2023-11-12
+4125-AIDRK,Male,0,Yes,No,26,No,No phone service,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,131.6,3436.5,Yes,2023-11-12
+6828-KBHVE,Female,0,Yes,Yes,66,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,41.39,2664.74,Yes,2023-11-12
+7829-RTEJS,Female,0,No,No,40,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,173.57,7056.83,Yes,2023-11-12
+2221-IXBLX,Female,0,No,No,43,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),130.22,5629.13,No,2023-11-13
+3549-EQRHR,Female,0,Yes,Yes,19,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),131.22,2507.57,No,2023-11-13
+3551-DMBPF,Male,0,No,No,30,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,112.24,3380.25,Yes,2023-11-14
+8404-VZCKY,Female,1,No,No,15,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),43.96,650.89,Yes,2023-11-14
+1473-LGUGK,Female,0,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,41.66,286.73,No,2023-11-15
+8552-WTGXE,Female,0,No,No,28,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),156.05,4389.65,Yes,2023-11-17
+6279-TNAAT,Male,1,Yes,No,14,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,151.41,2103.6,Yes,2023-11-17
+5598-STKRW,Male,1,Yes,No,15,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),191.08,2868.11,Yes,2023-11-18
+6996-NAJFA,Female,0,Yes,No,30,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,146.83,4366.13,No,2023-11-19
+3213-ZHHFW,Female,0,Yes,No,50,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,Yes,Electronic check,154.63,7631.52,Yes,2023-11-19
+9458-ZMMOF,Male,0,Yes,Yes,29,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),135.7,3820.79,Yes,2023-11-20
+2720-UDNWP,Female,0,No,Yes,35,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,Yes,Electronic check,162.24,5841.76,Yes,2023-11-20
+9612-VSSUK,Female,0,No,No,13,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),190.03,2514.13,Yes,2023-11-20
+1414-RKITD,Male,0,No,No,43,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),131.86,5795.75,No,2023-11-22
+4787-RKAIF,Female,0,Yes,No,39,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),123.84,4865.11,Yes,2023-11-22
+5468-DGURE,Male,0,No,No,26,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,One year,No,Mailed check,136.78,3642.84,Yes,2023-11-23
+9005-ZQMEU,Male,0,Yes,No,32,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),119.51,3866.73,Yes,2023-11-24
+3115-MOYSP,Male,0,No,No,40,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,151.65,6045.23,Yes,2023-11-24
+2075-INDWW,Female,0,No,Yes,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,68.2,3385.58,No,2023-11-25
+3985-SKASK,Female,1,No,Yes,26,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,160.64,4285.66,No,2023-11-26
+5170-ODCLJ,Female,0,Yes,No,57,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,161.57,9020.07,No,2023-11-26
+3727-WPCJF,Male,0,No,No,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,35.51,1652.58,No,2023-11-26
+2644-WLNLS,Male,0,Yes,No,31,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,144.48,4603.94,Yes,2023-11-26
+9301-OYFBJ,Male,0,Yes,No,41,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),131.0,5347.13,Yes,2023-11-27
+2756-ORYQU,Male,0,No,No,21,No,No phone service,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),127.02,2609.72,No,2023-11-29
+2922-EPEOU,Male,0,No,No,38,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),135.32,5051.9,No,2023-11-30
+6320-BIMGI,Female,0,Yes,Yes,14,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,110.71,1561.53,No,2023-12-02
+3093-ONLAS,Female,0,Yes,No,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,62.79,2372.91,Yes,2023-12-02
+5243-GTADK,Female,0,No,No,56,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,145.67,8090.08,Yes,2023-12-02
+8482-TYONR,Male,1,Yes,No,5,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),170.46,833.83,Yes,2023-12-02
+4673-QUQTY,Male,0,Yes,No,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),65.89,2500.65,No,2023-12-02
+1253-FDVZS,Female,0,Yes,No,38,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),112.77,4341.65,No,2023-12-03
+3611-CXMOL,Female,0,No,No,17,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,194.6,3235.26,Yes,2023-12-03
+3374-JSVAZ,Female,0,No,No,20,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),146.09,2877.33,Yes,2023-12-04
+6258-TXCOB,Male,0,Yes,Yes,47,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,104.7,4912.77,No,2023-12-04
+5959-ODDLG,Male,0,No,No,13,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Two year,No,Bank transfer (automatic),134.18,1780.78,No,2023-12-04
+9316-FJMUW,Male,0,Yes,No,54,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Mailed check,164.65,8646.63,Yes,2023-12-04
+9463-HVGIZ,Female,0,No,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),67.15,2035.71,No,2023-12-04
+1194-MNTDK,Female,0,No,No,51,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,No,Mailed check,146.46,7427.22,No,2023-12-04
+2612-BSUCE,Male,0,Yes,No,22,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),162.13,3471.45,Yes,2023-12-05
+7750-WMCJK,Male,1,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),171.3,3373.74,Yes,2023-12-06
+4345-DEOUF,Female,0,Yes,No,18,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,121.67,2207.72,Yes,2023-12-06
+5285-JWMUS,Female,0,Yes,No,47,No,No phone service,DSL,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,91.97,4331.32,No,2023-12-07
+1281-JMDCX,Male,0,No,Yes,49,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),137.04,6608.27,Yes,2023-12-08
+8206-TQDTF,Female,0,Yes,No,54,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Electronic check,161.23,8876.05,Yes,2023-12-09
+9924-PZQKI,Female,0,Yes,No,40,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),171.33,6835.49,No,2023-12-09
+5741-ZWWJL,Male,1,Yes,No,27,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),136.41,3582.7,Yes,2023-12-11
+2692-MOUMI,Male,0,Yes,No,45,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),141.78,6557.89,No,2023-12-11
+6847-KLHAC,Female,0,No,No,17,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),148.1,2524.16,Yes,2023-12-12
+6952-GATBN,Male,0,Yes,No,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),62.53,251.26,No,2023-12-14
+9207-NVHSD,Male,0,No,No,55,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),128.79,7027.51,No,2023-12-15
+9102-VZKQW,Female,0,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),163.34,4506.79,Yes,2023-12-16
+4492-GTYIT,Male,0,No,No,44,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,150.53,6513.25,Yes,2023-12-16
+5666-EHMFE,Male,0,No,No,14,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),176.98,2494.89,Yes,2023-12-16
+3723-BQEWU,Male,0,No,Yes,55,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),142.68,7928.49,No,2023-12-17
+1514-EDLKH,Male,0,No,No,23,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,No,Mailed check,153.52,3461.24,No,2023-12-18
+4943-OWZLE,Female,1,No,No,61,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,133.08,7901.47,Yes,2023-12-18
+2599-LSIHV,Male,0,Yes,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),42.15,2067.97,Yes,2023-12-20
+5807-FUXII,Male,0,No,No,11,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Electronic check,153.21,1713.24,Yes,2023-12-20
+5839-USCES,Male,1,Yes,Yes,52,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Electronic check,156.58,8184.11,Yes,2023-12-21
+3044-TDKGZ,Male,1,No,No,7,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Mailed check,143.01,979.42,No,2023-12-22
+6206-JLMVO,Female,0,Yes,Yes,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),174.35,5446.34,Yes,2023-12-23
+9123-HXTTS,Male,0,No,Yes,55,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),177.18,9813.56,Yes,2023-12-23
+5709-WYMOO,Male,0,No,No,41,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),105.91,4356.2,No,2023-12-23
+9889-MBNQM,Female,0,No,No,28,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),157.4,4536.27,No,2023-12-23
+6668-LXPQY,Male,0,No,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),42.9,2423.92,Yes,2023-12-24
+6185-AXYMI,Female,0,Yes,No,23,No,No phone service,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,115.83,2690.31,No,2023-12-24
+5417-BNQJL,Female,0,No,No,31,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,139.33,4215.91,Yes,2023-12-25
+8180-HDTLB,Male,0,No,Yes,29,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),171.21,4994.42,Yes,2023-12-25
+3134-ITJUN,Female,0,No,Yes,30,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),189.22,5738.92,Yes,2023-12-26
+4666-TQVIC,Male,0,No,No,25,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),125.32,3168.09,No,2023-12-26
+8293-JHBTT,Male,0,Yes,No,21,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,128.71,2679.34,Yes,2023-12-29
+1430-PRSAH,Female,0,No,No,38,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),167.48,6496.04,No,2023-12-29
+7947-WHYYH,Male,0,Yes,Yes,40,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),168.23,6745.68,No,2023-12-29
+3895-NPYCH,Female,0,No,No,9,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),153.78,1380.16,Yes,2023-12-30
+3354-WQXKS,Female,0,Yes,No,51,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),139.9,7122.29,No,2023-12-31
+1402-CRWUE,Male,0,Yes,No,38,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),185.6,7224.63,Yes,2023-12-31
+5072-JQRMK,Female,0,Yes,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),38.91,1358.74,No,2023-12-31
+4801-JVCRZ,Male,0,Yes,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),55.3,2331.87,No,2024-01-01
+4805-FHTKJ,Female,0,No,No,25,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,126.56,3147.53,Yes,2024-01-02
+7097-OQNEV,Female,0,No,Yes,29,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),175.15,5139.33,Yes,2024-01-03
+6524-QITGC,Female,0,Yes,Yes,19,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,140.23,2638.62,Yes,2024-01-03
+9115-OCCUV,Male,0,Yes,No,40,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,173.54,6853.58,Yes,2024-01-03
+1786-TCXCS,Female,1,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,170.32,4470.69,Yes,2024-01-04
+3344-JAZJS,Male,0,Yes,No,46,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,21.43,964.36,No,2024-01-05
+9350-GKRWO,Female,0,Yes,No,34,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,190.03,6638.29,Yes,2024-01-05
+2713-GUTKI,Female,1,No,No,29,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),51.64,1471.74,Yes,2024-01-05
+3419-GDFPT,Male,0,Yes,No,39,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,129.85,5203.38,Yes,2024-01-06
+5370-YJGAP,Male,1,Yes,Yes,34,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check,143.43,4800.74,Yes,2024-01-06
+4321-CQFLJ,Female,0,Yes,No,58,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),171.02,10028.04,Yes,2024-01-06
+1880-CXITE,Female,0,Yes,Yes,25,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,175.93,4501.98,Yes,2024-01-06
+3822-RCPKK,Male,0,No,No,37,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,151.57,5719.09,No,2024-01-07
+2288-OAYXJ,Female,0,Yes,No,31,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),145.12,4414.17,Yes,2024-01-07
+4752-VUKBX,Male,0,Yes,No,22,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),129.02,2896.83,No,2024-01-09
+2941-AJYWL,Male,0,No,No,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,52.51,266.04,Yes,2024-01-10
+6744-WPLQU,Male,0,Yes,Yes,61,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),164.42,9855.03,No,2024-01-11
+6375-XXHBM,Female,0,No,Yes,52,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),137.1,6991.3,Yes,2024-01-11
+2680-SNDCE,Female,0,Yes,No,45,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,26.93,1222.12,No,2024-01-12
+7771-QRNGM,Male,0,No,No,24,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,139.8,3428.05,Yes,2024-01-13
+6925-BPUUH,Female,0,No,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,58.63,2053.55,Yes,2024-01-13
+1157-YARWS,Male,0,No,No,57,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),141.33,8121.52,No,2024-01-13
+3769-JGNZX,Male,0,No,No,55,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),111.15,6157.95,Yes,2024-01-14
+3248-MCMIN,Female,0,Yes,No,57,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),155.99,8947.56,No,2024-01-14
+4309-NDDKS,Male,0,Yes,No,9,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),113.08,1008.13,No,2024-01-16
+9920-PGXYV,Female,0,No,Yes,23,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,157.39,3728.07,No,2024-01-16
+6194-GNLBC,Female,0,No,No,44,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.64,5073.73,No,2024-01-17
+6323-WXLUP,Male,0,Yes,Yes,12,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),122.47,1502.01,Yes,2024-01-18
+7882-VCYQV,Female,0,Yes,No,15,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,Yes,Electronic check,123.07,1862.39,Yes,2024-01-20
+2301-WDOJI,Female,0,No,No,17,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,126.61,2196.27,Yes,2024-01-21
+8012-EKDGK,Male,0,Yes,No,39,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,147.33,5696.68,Yes,2024-01-22
+6182-RQANF,Female,0,No,Yes,25,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic),103.58,2618.41,No,2024-01-23
+2872-CYASB,Female,0,Yes,Yes,3,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,161.18,491.15,Yes,2024-01-24
+2234-MOKNY,Male,1,Yes,No,55,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,140.12,7543.23,No,2024-01-25
+1807-ELWUH,Female,0,No,No,9,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Electronic check,161.41,1442.88,No,2024-01-25
+9212-HBGKZ,Male,0,Yes,No,44,Yes,Yes,DSL,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),123.48,5385.98,Yes,2024-01-25
+6624-BSFYZ,Female,0,No,No,22,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,137.31,2962.62,No,2024-01-26
+8404-LWSMK,Male,0,Yes,No,11,Yes,No,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,144.48,1569.65,No,2024-01-26
+2866-ZLASX,Female,1,No,No,35,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),165.39,5820.25,Yes,2024-01-27
+8803-TTNJS,Male,0,No,Yes,25,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,60.78,1516.22,Yes,2024-01-28
+5682-WIVRQ,Male,0,Yes,No,27,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,151.79,4148.58,Yes,2024-01-28
+8950-QWMMJ,Female,0,Yes,Yes,59,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),191.13,11151.02,Yes,2024-01-29
+4129-HKCRM,Female,0,Yes,No,43,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check,154.14,6649.68,No,2024-01-29
+3494-PFBYG,Female,0,Yes,No,28,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,172.25,4822.42,Yes,2024-01-31
+8147-OMWLO,Male,0,Yes,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,41.99,1045.33,Yes,2024-01-31
+2701-NSKMH,Male,0,Yes,No,48,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,61.2,3011.77,Yes,2024-01-31
+5138-WPSDW,Female,0,Yes,Yes,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),48.98,2008.15,No,2024-01-31
+9785-AQQGJ,Female,1,No,No,34,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),156.09,5200.13,Yes,2024-02-01
+5109-XJFQK,Male,1,No,Yes,32,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,142.2,4455.58,No,2024-02-02
+4998-QBSAO,Female,0,Yes,No,9,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),202.37,1769.34,No,2024-02-02
+8021-VMWCO,Female,0,Yes,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),62.02,1870.13,Yes,2024-02-02
+9775-WWGRO,Female,0,No,No,21,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,101.47,2166.61,No,2024-02-02
+7646-FCKCY,Male,0,No,No,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,60.9,2441.76,No,2024-02-02
+5405-UMNAU,Female,0,Yes,No,58,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,144.13,8519.01,No,2024-02-04
+1444-CLWEG,Female,0,No,No,67,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),149.77,10279.59,No,2024-02-04
+6361-KFBYO,Female,0,No,Yes,47,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Mailed check,114.72,5326.6,Yes,2024-02-07
+9020-PMKDE,Male,1,No,No,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,37.1,877.88,No,2024-02-07
+5888-JAXEJ,Male,0,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,42.13,2534.62,Yes,2024-02-08
+8365-MKNZF,Male,0,Yes,No,24,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),145.01,3398.59,Yes,2024-02-08
+2840-NUWCX,Female,0,No,Yes,18,No,No phone service,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,116.56,2044.65,Yes,2024-02-10
+5825-DSYYK,Male,0,Yes,No,22,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),157.48,3439.28,Yes,2024-02-10
+9537-HSINF,Male,0,Yes,No,15,No,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),136.92,2106.52,Yes,2024-02-10
+2462-PCOMC,Male,0,Yes,Yes,62,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),141.93,8912.51,Yes,2024-02-11
+9507-GCLLZ,Female,0,No,Yes,30,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),167.53,5025.15,No,2024-02-12
+7341-ZVGSF,Male,0,Yes,No,36,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,172.41,6335.91,No,2024-02-12
+6334-FEHCV,Male,0,No,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),46.97,2362.21,Yes,2024-02-14
+4354-SFNWB,Male,0,Yes,No,9,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),165.0,1489.56,Yes,2024-02-16
+6322-EOQRS,Male,0,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),42.39,926.82,No,2024-02-16
+5977-PLBSB,Female,0,No,No,23,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),115.68,2729.24,Yes,2024-02-16
+9592-MVNUY,Female,0,Yes,No,24,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),130.34,3209.32,Yes,2024-02-16
+4061-LPWNI,Male,0,Yes,No,45,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),167.73,7652.5,Yes,2024-02-17
+2779-IZQHE,Female,0,Yes,No,55,No,No phone service,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Mailed check,73.02,4024.41,Yes,2024-02-18
+7823-HGUJG,Female,0,Yes,Yes,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),47.37,2121.57,No,2024-02-18
+7756-JHAMT,Female,0,No,No,26,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,145.7,3742.39,Yes,2024-02-18
+2056-FQVCW,Female,0,Yes,Yes,37,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),165.0,6257.9,Yes,2024-02-19
+8936-TVSVP,Male,0,No,No,47,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,170.26,8013.13,Yes,2024-02-19
+3054-NHQGF,Male,0,No,No,30,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),186.98,5449.81,No,2024-02-19
+2341-NNJXC,Female,0,No,No,44,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),121.15,5414.35,No,2024-02-20
+8209-CTEAX,Female,0,Yes,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,60.11,2594.23,Yes,2024-02-21
+5708-ZTLCQ,Male,1,No,No,55,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),157.12,8504.08,No,2024-02-24
+1976-TNFCH,Female,0,No,No,20,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,158.78,3110.55,No,2024-02-25
+2288-PTNPK,Female,0,No,No,35,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),114.49,3973.89,No,2024-02-26
+6047-GDSMT,Male,0,No,No,65,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),179.26,11444.39,Yes,2024-02-26
+4652-AFIWZ,Male,0,No,No,23,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,191.89,4498.35,No,2024-02-27
+3618-SSDUO,Male,0,No,No,62,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,127.55,7747.93,Yes,2024-02-27
+4441-YYUJE,Female,0,No,No,33,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),139.57,4615.35,Yes,2024-02-28
+2459-YEOAN,Female,0,No,No,27,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Mailed check,110.9,2981.53,Yes,2024-02-29
+7396-ZEXNL,Male,1,Yes,No,45,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,One year,No,Credit card (automatic),158.73,7176.22,Yes,2024-02-29
+9456-UJADA,Male,0,No,No,50,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,151.81,7549.2,Yes,2024-03-01
+2663-ELNNN,Male,0,Yes,Yes,28,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,No,Credit card (automatic),134.03,3677.81,No,2024-03-03
+1797-BMWRM,Male,0,No,No,56,No,No phone service,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),129.85,7158.48,Yes,2024-03-04
+5333-HXXRA,Male,0,Yes,No,53,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,139.17,7280.24,No,2024-03-06
+7556-YWHBY,Male,0,Yes,Yes,36,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic),128.6,4598.33,Yes,2024-03-07
+2479-GTNEL,Male,0,Yes,Yes,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,47.39,1840.54,Yes,2024-03-08
+6359-EILTR,Female,0,No,No,26,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,163.92,4336.93,Yes,2024-03-12
+7007-DYVYZ,Male,0,No,No,14,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,172.84,2460.26,Yes,2024-03-13
+2134-RKQRL,Female,1,Yes,No,55,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),162.94,8725.04,Yes,2024-03-14
+1848-KHSGR,Male,0,No,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,55.12,2282.23,Yes,2024-03-14
+2663-KURSC,Male,0,Yes,No,15,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),171.11,2593.42,Yes,2024-03-15
+2416-JZNXT,Male,0,Yes,No,8,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,180.16,1449.09,Yes,2024-03-15
+7069-MTIZE,Male,0,No,No,29,No,No phone service,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Mailed check,120.97,3478.26,No,2024-03-16
+1012-LYIHB,Male,0,Yes,No,45,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,41.35,1819.6,No,2024-03-16
+4000-AGSLZ,Female,0,Yes,No,38,No,No phone service,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),115.84,4319.76,Yes,2024-03-16
+4610-IRXQX,Female,0,No,Yes,31,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),126.07,4024.17,Yes,2024-03-16
+9411-EEAEC,Female,0,Yes,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),52.75,535.13,No,2024-03-17
+6139-EHBOJ,Male,0,No,No,25,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Credit card (automatic),149.06,3634.19,Yes,2024-03-17
+6515-PQZBT,Male,0,No,Yes,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),44.85,999.25,Yes,2024-03-17
+1687-AEOAR,Male,0,No,No,44,Yes,No,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),109.2,4753.55,Yes,2024-03-18
+5401-OWTPN,Female,0,No,No,55,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),195.26,10707.06,Yes,2024-03-18
+6040-LJXCR,Female,0,Yes,No,40,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,161.45,6588.5,Yes,2024-03-20
+4893-BKYKD,Female,0,Yes,Yes,27,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,174.38,4844.57,No,2024-03-22
+9515-HRLFQ,Female,0,Yes,No,49,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),126.86,6356.83,Yes,2024-03-23
+4975-PJQXW,Male,0,Yes,No,45,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),128.89,5840.14,Yes,2024-03-23
+8912-ZBEZS,Male,0,No,No,23,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),122.35,2814.99,No,2024-03-23
+4007-WACES,Female,0,No,Yes,38,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),176.61,6577.8,Yes,2024-03-23
+7829-VRTUU,Male,0,No,No,33,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),20.61,689.23,No,2024-03-24
+3317-XIRRD,Male,0,No,No,29,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),178.14,5057.69,Yes,2024-03-25
+1320-WTJAJ,Male,0,Yes,No,30,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,173.87,5300.54,No,2024-03-26
+7458-THGNT,Male,0,Yes,Yes,65,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),57.16,3778.25,Yes,2024-03-27
+5328-TJCVS,Male,0,No,Yes,29,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),165.39,4728.78,No,2024-03-27
+3522-MSNHV,Male,0,Yes,No,32,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),179.92,5744.12,Yes,2024-03-28
+1345-UCSXT,Female,0,No,No,34,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,152.4,5214.23,Yes,2024-03-28
+8144-KSVBF,Female,1,Yes,No,19,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),145.29,2833.37,No,2024-03-28
+5937-ZDIHF,Female,0,Yes,No,33,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),154.2,5088.78,No,2024-03-28
+3131-EVAMY,Male,0,No,No,42,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,180.6,7552.66,Yes,2024-03-29
+2302-RMNPS,Female,0,Yes,Yes,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),41.7,1682.1,Yes,2024-03-29
+3751-HEFYG,Male,0,Yes,No,55,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,49.87,2791.06,Yes,2024-03-30
+7020-INZAX,Female,0,Yes,No,13,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),117.74,1490.48,No,2024-03-31
+3580-SYQUN,Male,0,Yes,No,19,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,113.9,2169.58,No,2024-04-01
+9084-GIIDI,Female,0,Yes,No,55,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),168.32,9402.34,Yes,2024-04-02
+3158-OMNMX,Female,1,Yes,Yes,23,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,127.14,2873.14,Yes,2024-04-02
+2188-RMQWC,Female,0,No,No,19,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Mailed check,129.4,2489.7,Yes,2024-04-04
+5795-LTZUK,Female,0,Yes,Yes,33,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic),157.46,5046.17,Yes,2024-04-04
+4137-IBVUK,Male,0,Yes,No,34,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),136.09,4497.64,Yes,2024-04-04
+7229-NJKVJ,Female,0,No,No,43,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),169.71,7345.19,Yes,2024-04-05
+4678-AYVQU,Male,0,Yes,No,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,43.08,984.07,Yes,2024-04-05
+7747-XCNFO,Male,1,No,No,22,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),122.67,2697.05,No,2024-04-05
+7162-OCVEQ,Male,0,No,No,46,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,No,Credit card (automatic),157.74,7045.09,No,2024-04-05
+1374-WYRKD,Male,0,Yes,No,41,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),177.06,7234.76,Yes,2024-04-08
+8577-DDRHL,Male,0,No,No,33,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Credit card (automatic),130.65,4197.6,Yes,2024-04-09
+5289-GLGPQ,Female,0,No,Yes,52,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,180.33,9177.96,Yes,2024-04-09
+4357-WXECP,Male,1,Yes,No,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),45.74,1876.49,No,2024-04-09
+4798-TQPFL,Male,0,Yes,No,41,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,123.51,5031.14,No,2024-04-09
+1479-IEOOP,Female,0,Yes,No,41,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),165.19,6835.94,No,2024-04-09
+2309-LBKBQ,Male,0,Yes,No,54,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card (automatic),138.38,7660.17,No,2024-04-10
+5613-SFGRZ,Female,0,No,No,25,Yes,No,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check,106.0,2692.86,Yes,2024-04-11
+5952-CMHLY,Female,0,Yes,No,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,69.3,2650.51,Yes,2024-04-13
+8529-AYELZ,Female,0,No,No,40,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),118.67,4617.48,No,2024-04-14
+8474-YJBFL,Female,0,Yes,No,55,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,139.19,7659.28,Yes,2024-04-15
+5536-GSXHD,Female,0,Yes,No,7,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,169.82,1172.8,Yes,2024-04-15
+5223-VZPDI,Female,0,No,No,31,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),159.81,5083.25,No,2024-04-16
+4872-RUYLK,Female,0,Yes,No,22,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),52.16,1120.66,No,2024-04-16
+1215-NVRLD,Female,1,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),188.47,8442.38,Yes,2024-04-17
+2049-LGUGM,Male,0,Yes,No,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,58.1,2456.35,Yes,2024-04-18
+6028-ZNUXH,Female,0,Yes,No,16,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),130.47,2052.01,No,2024-04-18
+2696-VYAPU,Female,0,Yes,No,30,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),88.19,2571.47,Yes,2024-04-20
+4860-MCXSN,Female,0,Yes,Yes,31,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),144.02,4562.9,No,2024-04-21
+4497-IAPJY,Male,1,No,No,21,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,165.19,3397.34,Yes,2024-04-21
+4643-BXRKH,Female,0,No,Yes,60,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),161.58,9463.86,Yes,2024-04-21
+9658-RVNAD,Female,0,No,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,47.47,1706.11,Yes,2024-04-22
+9618-FPIXX,Female,0,Yes,No,45,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),29.29,1279.35,Yes,2024-04-22
+1048-IYXBR,Male,0,No,No,39,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),173.99,6628.82,Yes,2024-04-22
+6280-SMQOK,Male,0,Yes,No,61,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,136.94,8164.42,Yes,2024-04-23
+4396-OBJAP,Male,0,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),49.54,914.49,No,2024-04-23
+2976-NMVBW,Male,0,Yes,No,50,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),97.31,4792.9,No,2024-04-24
+7932-VZHAX,Male,0,Yes,No,20,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),140.28,2795.9,No,2024-04-24
+4588-ZZXYN,Female,0,No,No,30,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),106.46,3183.8,No,2024-04-24
+1441-ZWFRO,Male,0,Yes,No,61,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),176.95,10761.77,No,2024-04-24
+5889-VNFJE,Female,0,No,Yes,43,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),149.61,6309.19,No,2024-04-24
+7143-YHIRZ,Female,0,Yes,No,52,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,174.04,9139.56,Yes,2024-04-25
+1325-ZYOXZ,Female,0,No,No,60,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),150.13,9053.68,Yes,2024-04-25
+4760-VBRGT,Male,0,Yes,No,15,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Electronic check,159.32,2406.54,No,2024-04-26
+3434-LMITJ,Male,0,Yes,Yes,47,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),202.75,9574.95,Yes,2024-04-28
+2609-ZFHTU,Male,0,Yes,No,39,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,185.24,7372.97,No,2024-04-29
+4750-SPVGO,Male,1,Yes,No,42,No,No phone service,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),125.05,5378.74,No,2024-04-29
+2422-MOCSS,Female,0,No,No,36,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,43.48,1608.74,No,2024-04-29
+5875-EGKSJ,Female,0,Yes,Yes,39,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),126.49,4982.53,Yes,2024-04-30
+5375-UGPLR,Female,0,No,Yes,7,No,No phone service,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),112.88,807.15,Yes,2024-04-30
+8287-PIFRI,Female,0,No,Yes,50,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),185.1,9041.8,No,2024-04-30
+1834-SGPHZ,Male,0,No,No,50,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,169.71,8595.11,No,2024-05-01
+6312-NMUYG,Female,1,Yes,No,22,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),191.03,4099.22,No,2024-05-02
+8900-OAFVW,Female,0,Yes,No,43,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),166.23,7091.13,No,2024-05-06
+8842-ZTJIK,Female,0,Yes,Yes,57,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,187.3,10878.02,Yes,2024-05-07
+8324-ZCQYS,Female,0,No,Yes,22,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Two year,No,Mailed check,132.38,2940.08,No,2024-05-07
+8972-CPICL,Female,1,Yes,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,48.14,1604.79,Yes,2024-05-08
+9515-ARRIJ,Female,0,No,No,30,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),175.1,5097.65,Yes,2024-05-08
+7078-TKKVN,Female,0,Yes,Yes,40,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),196.78,7898.26,Yes,2024-05-08
+4565-TNQCZ,Male,0,Yes,Yes,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,46.59,1263.49,No,2024-05-10
+2374-WNUDO,Male,0,Yes,No,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),43.06,2297.98,Yes,2024-05-10
+7970-TEWDA,Female,0,No,No,35,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),142.12,4967.54,Yes,2024-05-10
+4710-VQXQY,Male,0,Yes,No,51,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,148.77,7595.0,No,2024-05-10
+3559-YLGEX,Male,1,Yes,No,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,62.79,505.23,Yes,2024-05-11
+3157-WCRGY,Female,0,No,Yes,37,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),116.4,4399.13,No,2024-05-11
+5170-GOEAW,Female,0,No,No,54,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,169.27,9362.87,No,2024-05-11
+8281-TYDNT,Female,0,No,No,56,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),174.43,9956.22,Yes,2024-05-11
+2965-ATEJS,Female,0,Yes,No,28,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),146.42,4164.74,Yes,2024-05-12
+1343-TTSBJ,Male,1,No,No,23,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,165.49,3891.95,Yes,2024-05-12
+9486-HXDVU,Female,0,Yes,No,47,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Two year,No,Electronic check,110.92,5353.73,Yes,2024-05-14
+1910-WGKWI,Female,0,Yes,No,58,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),138.91,8133.42,No,2024-05-14
+3082-NAMCA,Male,0,Yes,No,35,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),168.48,5916.17,No,2024-05-15
+4078-MIVTN,Female,0,No,Yes,43,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,164.12,6936.96,No,2024-05-16
+1155-RSRDO,Male,0,No,No,39,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),156.52,6095.81,Yes,2024-05-16
+6058-FPQJI,Female,0,No,No,60,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,170.01,10284.7,Yes,2024-05-17
+9255-TXNFM,Male,0,No,Yes,51,No,No phone service,Fiber optic,No,No,No,No,No,No,Two year,No,Electronic check,94.89,4782.79,Yes,2024-05-17
+9664-OQXLC,Female,0,Yes,No,40,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),171.41,6681.14,Yes,2024-05-17
+7800-GXTLX,Female,0,Yes,Yes,22,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,49.84,1117.76,No,2024-05-17
+2663-TVRWC,Female,0,No,No,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),51.48,1939.09,Yes,2024-05-17
+7349-EXJLG,Male,1,Yes,Yes,28,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),162.19,4477.29,No,2024-05-17
+5702-JCXRY,Male,0,Yes,No,14,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),169.64,2430.98,No,2024-05-18
+9442-ERIAF,Male,0,Yes,No,49,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),77.2,3791.73,No,2024-05-18
+6726-NYLTF,Male,1,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),171.21,4488.5,Yes,2024-05-18
+8211-BBGXM,Male,0,Yes,No,48,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),143.64,6688.99,No,2024-05-19
+2817-WWYJY,Female,0,Yes,Yes,29,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,128.7,3778.14,Yes,2024-05-19
+9642-BQBCU,Female,1,Yes,Yes,36,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),194.92,6822.19,No,2024-05-20
+5557-EPQMC,Female,1,Yes,No,11,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),120.31,1321.07,Yes,2024-05-20
+1067-NOKBT,Male,0,No,No,45,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),118.2,5227.21,No,2024-05-21
+3246-VNHOD,Female,0,No,No,35,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),186.7,6529.09,Yes,2024-05-21
+4077-BBGXZ,Male,0,No,Yes,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),61.44,2191.37,No,2024-05-22
+8271-KYHME,Male,0,No,No,48,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,165.13,7913.75,No,2024-05-22
+6856-IRRSY,Male,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),185.98,4571.15,Yes,2024-05-22
+4254-RWNUO,Female,1,Yes,No,61,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),194.66,11770.2,No,2024-05-22
+3436-SABWD,Male,0,Yes,No,32,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,183.16,5800.14,Yes,2024-05-23
+9956-ZHKBS,Female,0,No,No,23,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),169.87,3903.04,Yes,2024-05-24
+7725-FDITS,Female,0,Yes,No,27,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),163.39,4310.16,No,2024-05-24
+6481-DWGPY,Female,0,Yes,No,33,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),135.0,4432.49,Yes,2024-05-24
+2329-GQYRU,Female,1,No,No,53,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),181.87,9592.43,Yes,2024-05-25
+6762-MTOLS,Female,0,Yes,No,36,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,174.52,6181.09,Yes,2024-05-26
+6922-TYICP,Male,0,No,No,49,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),128.92,6260.45,No,2024-05-26
+5705-LURKO,Male,0,Yes,No,5,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,128.61,661.68,Yes,2024-05-27
+2758-EJJFF,Male,0,Yes,No,40,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),139.45,5644.31,Yes,2024-05-27
+1341-ZEYLR,Female,1,No,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),38.39,725.81,Yes,2024-05-27
+3699-HSMWN,Male,0,Yes,No,37,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,154.97,5891.55,Yes,2024-05-28
+9938-UAAXD,Male,0,Yes,No,37,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),90.89,3357.57,No,2024-05-29
+4586-KVZPC,Male,1,No,No,62,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Electronic check,143.56,8746.84,No,2024-05-30
+5764-KUGWP,Male,0,Yes,No,42,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),177.39,7472.75,Yes,2024-05-30
+5784-JPQSJ,Female,0,No,Yes,15,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),164.48,2459.98,Yes,2024-05-30
+4366-SQHRR,Male,0,No,No,22,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,173.26,3755.17,Yes,2024-05-31
+5414-TCWBU,Female,0,Yes,Yes,27,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),145.78,3970.33,Yes,2024-05-31
+5815-PZIFV,Female,0,Yes,No,42,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Electronic check,127.85,5516.64,No,2024-06-02
+4991-XRIBK,Female,1,Yes,No,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),52.14,750.1,Yes,2024-06-02
+8101-TVUAJ,Male,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Mailed check,146.69,4392.97,No,2024-06-03
+4854-XKKFT,Female,0,Yes,No,41,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),159.68,6386.48,No,2024-06-03
+5527-KTWQF,Female,0,Yes,No,44,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),147.92,6608.11,No,2024-06-04
+1842-PRNIF,Female,0,Yes,No,18,Yes,No,DSL,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),88.91,1564.01,No,2024-06-04
+1264-ULQLF,Male,0,Yes,No,33,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,No,Credit card (automatic),129.35,4305.01,No,2024-06-05
+4445-OEETU,Female,0,Yes,No,31,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),132.75,4108.31,No,2024-06-05
+4668-BGBDW,Female,0,Yes,No,14,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,119.63,1651.56,Yes,2024-06-05
+8843-FEOQW,Male,0,No,No,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),57.67,2263.71,No,2024-06-06
+8442-EDEYO,Male,0,Yes,No,54,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),191.13,10547.77,No,2024-06-07
+2756-FEQFK,Male,0,Yes,No,53,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),135.24,7093.22,Yes,2024-06-08
+5869-UIRQG,Male,0,No,No,18,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),117.37,2126.82,No,2024-06-08
+1013-RFEHE,Male,0,No,No,55,No,No phone service,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),99.78,5474.31,Yes,2024-06-08
+1749-ZQRJZ,Male,0,Yes,No,58,No,No phone service,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),131.49,7711.1,No,2024-06-09
+6483-IXEJE,Male,0,Yes,Yes,41,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),186.9,7436.64,No,2024-06-09
+1966-JACGG,Male,0,Yes,No,30,Yes,Yes,DSL,No,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic),131.58,3977.46,No,2024-06-11
+8125-LKILE,Female,0,No,No,9,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),134.88,1197.46,No,2024-06-11
+2529-RQNVK,Female,0,No,No,38,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),181.33,6739.32,No,2024-06-11
+6164-ZXXRM,Female,0,Yes,Yes,41,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),189.15,7925.45,No,2024-06-12
+7425-POHFZ,Male,1,Yes,No,46,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,154.39,7013.36,Yes,2024-06-12
+1381-GCNSN,Female,1,Yes,No,20,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),183.95,3643.92,No,2024-06-12
+5187-JOPKL,Female,0,Yes,No,30,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),190.04,5713.62,Yes,2024-06-13
+3422-VGXXB,Male,0,No,Yes,46,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),24.89,1178.48,No,2024-06-13
+5986-SIIVX,Male,1,Yes,No,41,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,110.78,4515.27,No,2024-06-13
+9780-MGIPI,Female,0,Yes,Yes,38,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),150.48,5567.2,No,2024-06-13
+9388-LFEBV,Female,0,Yes,Yes,23,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),158.43,3707.96,Yes,2024-06-13
+1202-DOIGE,Female,0,Yes,No,39,No,No phone service,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),110.91,4289.6,No,2024-06-15
+9299-AAISE,Female,0,No,Yes,23,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,179.19,4185.72,Yes,2024-06-15
+8461-MTYJY,Female,0,Yes,No,49,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),153.95,7556.74,No,2024-06-15
+9186-MVIJR,Female,0,Yes,No,65,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,167.29,11009.25,Yes,2024-06-16
+6877-ODRCO,Male,0,Yes,Yes,62,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,One year,Yes,Credit card (automatic),149.2,9408.07,No,2024-06-16
+2175-GUCXM,Male,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Mailed check,157.44,4342.75,Yes,2024-06-17
+4972-KEKPG,Female,0,Yes,Yes,42,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,117.14,5015.06,Yes,2024-06-18
+8227-RHECY,Male,1,No,No,40,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,141.06,5566.79,No,2024-06-18
+1855-DULMH,Female,0,No,No,17,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,Yes,Electronic check,142.48,2476.6,Yes,2024-06-18
+4962-THFQY,Female,0,Yes,No,27,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,118.56,3118.95,No,2024-06-19
+6287-PVMIG,Female,0,No,No,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),65.58,3002.55,No,2024-06-19
+1091-IESNI,Male,0,No,No,53,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,146.55,7753.4,No,2024-06-19
+6099-PVWQO,Male,0,Yes,No,39,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),157.21,5996.52,Yes,2024-06-20
+2427-AJLQY,Male,0,Yes,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),62.27,2614.81,No,2024-06-21
+9986-BRLEQ,Male,0,No,No,24,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),137.95,3387.93,No,2024-06-23
+4087-EWGOP,Female,0,Yes,No,42,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),137.93,5871.65,Yes,2024-06-23
+1355-PJZWQ,Female,0,No,No,47,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),159.23,7350.99,No,2024-06-23
+8156-VCPNV,Female,0,No,No,40,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),115.33,4706.85,No,2024-06-24
+2931-HMGAQ,Male,0,No,No,27,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),171.36,4557.25,No,2024-06-24
+4205-TASOR,Female,0,No,No,45,Yes,No,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),112.28,5173.02,Yes,2024-06-24
+5761-WBKFR,Female,0,Yes,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,37.97,1505.56,No,2024-06-25
+6496-YJGJM,Female,0,Yes,No,68,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,No,Mailed check,153.92,10637.43,No,2024-06-25
+1919-YSHBX,Male,0,Yes,No,19,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.5,356.37,Yes,2024-06-26
+4216-AVLIB,Male,0,No,Yes,10,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Mailed check,138.71,1359.98,No,2024-06-26
+2133-ZNDRY,Male,0,Yes,Yes,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),41.91,694.46,No,2024-06-27
+9072-RMVVG,Female,0,Yes,Yes,35,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),111.77,3962.72,Yes,2024-06-27
+8048-CQHRC,Female,0,No,Yes,14,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,168.15,2406.9,No,2024-06-27
+5578-WYGRE,Female,1,Yes,No,10,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),133.39,1356.34,No,2024-06-29
+5904-FLKXY,Male,0,No,No,33,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,No,Electronic check,140.69,4594.78,No,2024-06-29
+3676-DFPNX,Male,0,No,No,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,69.77,3617.25,Yes,2024-06-30
+3321-HVYPF,Female,0,Yes,No,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),39.88,1784.37,Yes,2024-06-30
+1405-XZVLW,Male,0,Yes,No,47,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),168.41,7902.46,No,2024-06-30
+5780-VQHCN,Male,0,Yes,No,16,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic),163.6,2565.63,Yes,2024-07-01
+2043-XDHFG,Male,0,Yes,No,50,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,151.41,7429.7,No,2024-07-01
+6881-ZWIJO,Male,0,Yes,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),62.3,1939.56,Yes,2024-07-02
+5913-LOFKQ,Male,0,Yes,No,35,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),129.66,4579.36,No,2024-07-02
+1713-QZGAU,Male,0,Yes,No,36,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),141.46,4946.0,No,2024-07-02
+1960-EAKYU,Female,0,Yes,No,62,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),127.7,7908.54,No,2024-07-03
+1963-XNHLA,Male,0,Yes,No,43,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),126.51,5346.55,Yes,2024-07-03
+7928-VIGKH,Male,0,Yes,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),55.41,1874.0,Yes,2024-07-03
+5570-CSGAS,Male,0,Yes,No,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,48.6,1839.0,Yes,2024-07-03
+2584-KUIYT,Male,0,Yes,No,37,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),170.55,6378.65,Yes,2024-07-03
+2047-VCMUF,Male,0,Yes,Yes,21,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Electronic check,150.03,3171.66,No,2024-07-03
+1806-FNLIT,Male,0,Yes,Yes,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),45.55,1218.25,No,2024-07-04
+5315-TSMCW,Male,0,Yes,No,22,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),162.69,3475.14,Yes,2024-07-04
+5699-QYVSD,Female,0,Yes,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),62.62,2238.87,No,2024-07-05
+2296-EFIHG,Male,0,Yes,No,25,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),131.96,3280.15,No,2024-07-05
+7666-QWMQT,Female,0,No,Yes,46,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,184.46,8510.79,No,2024-07-05
+4833-NIVMV,Male,0,No,No,16,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),139.82,2271.0,No,2024-07-06
+6331-JWEGH,Male,0,Yes,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,40.12,433.66,No,2024-07-07
+6515-ZOCJP,Male,1,No,No,61,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),123.58,7532.49,No,2024-07-07
+5148-PHLXD,Male,0,No,No,4,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,155.42,634.8,No,2024-07-10
+8832-ORMYP,Male,0,Yes,No,18,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Mailed check,152.2,2689.87,No,2024-07-11
+4588-TYYDI,Male,0,No,No,48,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),163.47,7717.34,Yes,2024-07-12
+1257-DXRZD,Male,0,Yes,Yes,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),50.24,491.38,Yes,2024-07-12
+8682-BLAPA,Male,0,Yes,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),71.57,2402.67,Yes,2024-07-12
+6901-WAWQG,Female,0,No,No,26,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),177.0,4482.33,Yes,2024-07-13
+2545-YPCMM,Female,0,No,Yes,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,42.21,1670.0,Yes,2024-07-13
+2767-KUYKA,Male,0,Yes,No,36,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,187.18,6914.26,No,2024-07-13
+2479-IPZUB,Female,0,Yes,No,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),62.42,3160.72,No,2024-07-13
+7487-GAFBL,Male,0,Yes,No,52,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),161.84,8570.65,No,2024-07-14
+1634-VRPKA,Female,0,No,Yes,35,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),142.24,4963.25,Yes,2024-07-14
+6497-JJKFE,Female,0,Yes,No,21,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,129.43,2644.66,Yes,2024-07-14
+5404-KWEHQ,Female,0,No,No,48,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,167.41,8107.26,No,2024-07-15
+3496-OJILA,Female,0,Yes,No,44,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,138.23,6140.3,No,2024-07-16
+5961-PCQPP,Male,0,Yes,No,55,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,183.75,10382.97,Yes,2024-07-18
+2775-EUVHD,Female,0,Yes,Yes,10,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),166.1,1706.17,No,2024-07-19
+2679-NUBHA,Male,0,Yes,No,44,Yes,Yes,DSL,No,No,Yes,No,No,Yes,One year,No,Electronic check,124.88,5336.48,No,2024-07-20
+6593-DPGZV,Female,0,Yes,No,59,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic),159.86,9676.48,No,2024-07-20
+2386-EDAAB,Female,0,Yes,Yes,29,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check,170.63,4956.55,Yes,2024-07-23
+3750-PRDMM,Female,0,No,No,49,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,183.73,9262.24,Yes,2024-07-24
+2588-WXPOX,Male,0,Yes,Yes,44,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),114.68,5056.58,No,2024-07-24
+5050-VHUMG,Male,0,Yes,Yes,26,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,149.66,3975.56,Yes,2024-07-24
+8636-NSSAN,Male,0,Yes,Yes,37,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),113.49,4161.77,Yes,2024-07-24
+2635-IRMHP,Female,0,Yes,No,19,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,209.71,4040.52,Yes,2024-07-25
+4820-VQMGF,Female,0,Yes,No,65,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),153.5,10083.06,No,2024-07-26
+6927-POWQM,Female,0,No,Yes,31,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),159.96,5098.78,Yes,2024-07-26
+7512-MNNBL,Female,0,Yes,No,17,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),167.71,2884.22,No,2024-07-27
+2897-LPAIB,Male,0,No,Yes,27,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,114.53,3130.14,Yes,2024-07-27
+3932-SXQRL,Male,0,Yes,No,25,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,196.43,4779.28,Yes,2024-07-27
+1922-VIFRK,Male,0,Yes,No,50,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),145.56,7238.19,Yes,2024-07-27
+5166-PEYKL,Female,0,Yes,No,25,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),164.94,4183.5,No,2024-07-27
+4051-EVKAZ,Male,0,Yes,No,25,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),158.57,3877.42,No,2024-07-27
+3905-TNQRO,Female,0,No,No,43,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,176.0,7427.99,No,2024-07-28
+1817-VZWCX,Female,0,Yes,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,65.42,985.06,Yes,2024-07-29
+1543-LPXXJ,Female,0,Yes,Yes,33,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),161.49,5236.05,Yes,2024-07-31
+6614-XPBJD,Male,0,No,No,29,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),116.83,3390.27,Yes,2024-07-31
+1223-ETELZ,Female,0,Yes,Yes,33,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),163.33,5253.26,Yes,2024-08-01
+3425-DCOBK,Male,0,No,Yes,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,40.13,2358.0,No,2024-08-01
+9863-BRLHC,Female,0,No,No,47,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),169.68,7847.12,No,2024-08-02
+2120-MAGGB,Male,0,Yes,Yes,29,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),153.71,4470.2,No,2024-08-02
+2527-YKOHX,Male,0,Yes,Yes,43,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,196.07,8339.12,Yes,2024-08-03
+3504-QUKBJ,Female,0,Yes,No,8,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),123.16,1000.4,No,2024-08-03
+1186-GGBGC,Male,0,Yes,No,9,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),178.96,1632.8,Yes,2024-08-04
+2590-UCAWB,Male,0,No,No,14,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),178.08,2528.32,No,2024-08-04
+5217-RHDDC,Female,0,Yes,No,22,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,190.66,4179.63,Yes,2024-08-04
+6830-ZSCKT,Male,0,No,Yes,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),49.61,2532.49,No,2024-08-06
+9212-TSVUU,Female,0,No,No,49,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Mailed check,162.08,8036.46,No,2024-08-06
+2638-BFGYW,Male,0,Yes,Yes,21,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),177.69,3621.63,No,2024-08-06
+3938-VAYSI,Female,0,Yes,No,39,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,One year,No,Mailed check,140.4,5508.95,No,2024-08-06
+4042-XSBFF,Male,0,No,No,39,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),183.41,7329.24,Yes,2024-08-07
+3633-TLWJN,Female,0,No,Yes,56,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),125.66,6935.64,Yes,2024-08-08
+3229-VUXQL,Male,0,No,No,64,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),103.42,6674.06,Yes,2024-08-08
+3731-QOKTT,Male,0,Yes,No,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),61.76,2040.57,Yes,2024-08-08
+8022-SHWPM,Female,0,Yes,Yes,31,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),177.64,5597.76,No,2024-08-08
+3625-YIJHS,Male,0,No,No,26,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,178.12,4613.03,No,2024-08-08
+9410-JQYWN,Female,0,No,No,14,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),160.96,2233.53,No,2024-08-08
+7531-OGUIN,Female,0,No,No,36,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,178.08,6542.93,Yes,2024-08-09
+5462-OQZLC,Female,0,No,No,40,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),179.24,6970.7,No,2024-08-09
+9679-PRCWY,Male,0,Yes,Yes,20,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),164.64,3365.57,Yes,2024-08-09
+8831-HWNBV,Female,0,Yes,No,51,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Mailed check,118.84,5887.75,No,2024-08-09
+2845-SNWON,Male,0,Yes,No,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,50.09,2671.76,No,2024-08-10
+4774-LKOVD,Female,0,Yes,No,47,No,No phone service,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,102.52,4778.63,Yes,2024-08-12
+6067-RISOE,Male,0,No,Yes,42,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),140.04,5959.23,Yes,2024-08-13
+8500-PLOWV,Male,0,Yes,No,34,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),140.0,4702.18,No,2024-08-14
+5767-DNCJA,Female,0,Yes,Yes,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),49.2,1460.31,No,2024-08-15
+2886-MBTFR,Female,0,Yes,No,19,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),122.14,2354.99,No,2024-08-16
+8526-NEBEY,Female,0,Yes,No,50,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,170.87,8487.71,Yes,2024-08-17
+2279-ROPPX,Female,0,Yes,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),35.2,673.22,Yes,2024-08-17
+1700-IXZDI,Female,0,No,No,60,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),161.73,9726.63,No,2024-08-17
+7680-DQTOI,Female,0,No,No,21,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.5,384.73,No,2024-08-18
+4191-PQTZG,Female,0,Yes,No,18,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),187.25,3291.94,No,2024-08-18
+6690-ULFRJ,Female,0,Yes,No,56,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),177.59,9835.69,No,2024-08-18
+2073-WCENA,Male,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,64.89,962.38,Yes,2024-08-20
+7432-IEGSS,Male,0,Yes,No,25,Yes,No,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),120.16,3087.27,No,2024-08-20
+4731-CBAFF,Male,0,No,No,49,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),215.81,10665.84,No,2024-08-20
+1718-HFWPM,Male,0,Yes,No,20,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),170.68,3496.63,No,2024-08-22
+7317-KADIZ,Male,1,Yes,No,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),41.82,2627.1,Yes,2024-08-24
+6034-HLNRC,Male,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,204.16,3613.9,Yes,2024-08-24
+4970-MXJSA,Male,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),186.49,5164.09,No,2024-08-25
+5480-ZSMVM,Male,0,Yes,No,17,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,155.89,2650.51,No,2024-08-27
+4966-BPNGA,Male,0,No,Yes,47,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),172.33,7951.03,No,2024-08-27
+7656-DFMET,Male,0,No,No,26,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),165.18,4360.87,Yes,2024-08-27
+7271-WMRCW,Female,0,Yes,No,42,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),183.04,7643.9,Yes,2024-08-28
+6237-UUYDR,Male,0,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),41.12,1972.89,No,2024-08-29
+6798-OCIFQ,Female,0,Yes,No,36,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),179.24,6554.74,No,2024-08-30
+9368-TVAVA,Female,0,Yes,No,28,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),155.11,4383.64,No,2024-08-30
+8174-OKAAU,Male,0,Yes,No,16,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),156.74,2581.34,Yes,2024-08-30
+2813-ZZXHV,Male,0,No,No,55,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,211.25,11922.92,Yes,2024-08-30
+4881-HDRFH,Male,0,No,No,52,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),126.5,6685.57,No,2024-08-31
+3884-EQMCB,Female,0,Yes,No,64,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),136.3,8569.45,Yes,2024-09-01
+1187-QQBNI,Female,1,No,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),54.14,1851.76,No,2024-09-01
+8344-UNCNY,Male,0,No,No,52,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),212.39,10788.26,Yes,2024-09-02
+7520-SUIEU,Female,0,Yes,Yes,35,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,211.89,7459.92,Yes,2024-09-02
+3472-JDVQI,Female,1,No,No,28,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),156.25,4348.1,No,2024-09-02
+1724-FLIRL,Female,0,Yes,No,51,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,114.27,5733.39,No,2024-09-03
+2522-OXIZC,Female,0,No,No,23,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,165.1,3859.93,Yes,2024-09-04
+4948-EDPKH,Male,0,No,No,19,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),186.26,3505.58,No,2024-09-05
+8761-GWZOK,Male,1,Yes,No,36,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),179.83,6493.72,Yes,2024-09-08
+6273-BDKHD,Female,0,No,No,21,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),122.52,2631.19,Yes,2024-09-08
+1081-GTZQO,Female,0,No,Yes,44,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Electronic check,193.03,8521.75,Yes,2024-09-08
+4083-WFQQL,Female,0,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,42.06,2270.38,No,2024-09-08
+1034-DJWKO,Female,0,Yes,No,27,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,155.38,4115.49,No,2024-09-08
+9868-XCSYW,Male,0,Yes,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,68.71,1423.56,No,2024-09-09
+1216-BNVAH,Male,0,Yes,No,22,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,148.0,3329.69,Yes,2024-09-09
+1307-JHPQS,Male,0,No,No,33,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),178.26,5911.65,Yes,2024-09-10
+8154-HQYJM,Male,0,No,Yes,40,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),180.05,7042.66,No,2024-09-11
+4560-FQHIR,Female,0,Yes,No,18,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),153.79,2828.13,No,2024-09-12
+5186-HYTHW,Male,0,No,No,60,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),175.9,10813.49,No,2024-09-12
+7067-BORHU,Female,0,No,No,21,Yes,No,DSL,No,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),115.52,2362.56,No,2024-09-13
+7841-TWTPM,Female,0,Yes,No,57,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,166.28,9714.79,No,2024-09-13
+9719-AABSY,Male,0,Yes,No,25,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic),171.53,4394.29,No,2024-09-15
+2626-EJVDF,Male,0,Yes,Yes,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),43.65,2314.27,No,2024-09-16
+1104-QKAID,Male,0,No,No,49,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),176.64,8406.86,No,2024-09-16
+9621-GISKF,Male,0,Yes,No,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),56.47,2130.0,Yes,2024-09-16
+4669-ZRINS,Female,0,No,No,10,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),176.31,1788.87,Yes,2024-09-17
+9860-HCONT,Male,0,Yes,Yes,26,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),167.54,4418.78,Yes,2024-09-17
+5981-RFPKU,Male,1,Yes,No,20,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),154.52,3136.27,Yes,2024-09-17
+8932-EGOFZ,Female,0,No,Yes,46,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),147.37,6837.31,No,2024-09-18
+1616-PSPCV,Female,0,Yes,No,32,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),119.93,3817.5,No,2024-09-19
+3450-MAKDX,Female,0,Yes,Yes,41,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),204.67,8331.5,Yes,2024-09-19
+2618-WCRXO,Female,0,No,No,36,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),207.46,7657.27,No,2024-09-19
+8535-KWWZD,Female,0,No,No,21,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,118.53,2534.75,Yes,2024-09-19
+2896-UWBAI,Male,0,No,No,60,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,126.42,7756.95,No,2024-09-21
+4039-KKGIE,Male,0,Yes,No,11,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),117.77,1308.18,No,2024-09-21
+2082-FXERC,Female,0,Yes,Yes,30,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,146.7,4278.86,No,2024-09-23
+4384-JNEVK,Female,0,Yes,No,32,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,199.05,6487.67,No,2024-09-23
+7084-MUIVY,Female,0,No,Yes,31,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,156.89,4808.61,No,2024-09-24
+7693-LPHGS,Male,0,Yes,No,32,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,183.19,5880.37,Yes,2024-09-25
+1512-FMCOV,Female,0,Yes,No,46,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,178.88,8393.97,Yes,2024-09-26
+8609-ZWNDP,Female,1,Yes,Yes,34,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),194.34,6435.63,No,2024-09-28
+7114-CMHDH,Female,0,Yes,No,21,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),105.92,2211.89,Yes,2024-09-28
+5965-UXZTW,Male,1,Yes,No,29,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),172.6,4875.29,No,2024-09-28
+2153-VLOUZ,Male,0,Yes,Yes,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,52.53,3015.06,Yes,2024-09-28
+9748-QQDMW,Female,0,Yes,No,46,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),141.21,6598.12,Yes,2024-09-29
+7633-MFYBG,Male,0,Yes,No,44,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),184.74,8330.09,No,2024-09-30
+4769-YGMCY,Male,0,Yes,No,57,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,188.28,10603.12,Yes,2024-10-02
+6954-XOTKQ,Female,0,Yes,No,47,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),179.82,8567.82,No,2024-10-03
+6486-VVAYJ,Male,0,No,Yes,22,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Mailed check,118.23,2535.7,Yes,2024-10-03
+8074-ZWTPO,Male,0,No,Yes,22,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),140.77,3066.07,Yes,2024-10-03
+6169-KVHFZ,Male,0,No,No,37,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),111.49,4045.43,Yes,2024-10-03
+2346-YWOMG,Male,0,Yes,No,55,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),141.92,7712.03,No,2024-10-04
+3130-MLJNP,Male,0,Yes,No,17,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),200.26,3319.03,Yes,2024-10-04
+9686-VLHDU,Male,0,No,No,40,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,159.01,6416.14,Yes,2024-10-04
+6378-KZAAB,Male,0,No,Yes,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),66.62,2525.79,Yes,2024-10-06
+2522-KNBFZ,Female,0,Yes,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),41.85,828.39,No,2024-10-06
+4173-KIMPV,Male,0,Yes,No,46,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),193.87,8668.48,Yes,2024-10-06
+2986-JRPOQ,Female,0,Yes,No,42,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),170.03,7037.45,Yes,2024-10-07
+9746-PQHUE,Female,0,Yes,No,27,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),140.66,3692.14,Yes,2024-10-07
+3281-URERS,Male,0,Yes,No,55,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,166.35,9107.45,No,2024-10-08
+7408-FPIIN,Male,1,No,No,55,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),164.76,9289.6,Yes,2024-10-08
+6486-MIVJY,Male,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),176.92,3768.76,Yes,2024-10-09
+2936-FRNYW,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,186.18,5681.84,Yes,2024-10-09
+8971-PMLWM,Male,0,Yes,No,25,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),166.78,4181.84,Yes,2024-10-09
+7311-AKUSO,Male,0,Yes,Yes,65,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,216.28,14140.9,Yes,2024-10-11
+9593-QOOIK,Female,0,No,No,58,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),200.71,11887.97,Yes,2024-10-12
+8816-HTUPU,Female,0,No,No,39,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),168.65,6383.31,No,2024-10-13
+3563-LIDTD,Male,0,Yes,No,53,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),188.84,9883.09,Yes,2024-10-13
+2553-SHPGG,Male,0,Yes,No,40,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),193.44,7610.19,Yes,2024-10-14
+2844-IJMDB,Female,0,No,No,53,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),115.87,6306.72,Yes,2024-10-15
+5658-EGFZH,Female,0,No,No,59,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,170.16,9922.36,Yes,2024-10-15
+4621-LKUPN,Male,0,Yes,No,53,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),174.94,9304.08,Yes,2024-10-15
+1106-TEKHF,Male,1,Yes,No,45,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),205.99,9114.07,Yes,2024-10-16
+3794-VPEDT,Female,0,No,No,11,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,136.39,1529.13,No,2024-10-16
+8393-INVNN,Male,1,Yes,Yes,55,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),20.11,1090.79,Yes,2024-10-16
+5230-WKOWQ,Male,1,Yes,No,30,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Mailed check,155.76,4700.49,No,2024-10-17
+7494-FKXLK,Female,0,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,43.64,2722.91,No,2024-10-17
+8324-DSUWI,Male,0,Yes,No,62,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),203.93,12577.93,Yes,2024-10-18
+1864-EBYLI,Male,0,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),46.08,2804.88,No,2024-10-19
+6152-MSVCV,Female,0,Yes,Yes,61,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),144.39,8908.52,Yes,2024-10-19
+9856-IFYXG,Female,0,Yes,No,53,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,164.39,8712.0,Yes,2024-10-19
+5778-SEFUO,Male,0,Yes,No,34,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),175.89,5838.2,Yes,2024-10-20
+8074-RAOAY,Male,0,Yes,No,55,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),167.16,9366.55,No,2024-10-20
+1959-VMJPG,Male,0,No,No,38,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,163.6,6364.42,No,2024-10-20
+3934-JRDQC,Female,0,No,No,40,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),155.53,6220.5,Yes,2024-10-21
+8752-OAKTC,Female,0,Yes,No,29,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,182.28,5160.21,Yes,2024-10-22
+6903-ZIKTM,Female,0,Yes,No,36,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),192.08,7097.48,Yes,2024-10-23
+7583-LGWND,Female,0,Yes,No,42,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),157.82,6437.18,No,2024-10-24
+1415-ZFRYX,Male,0,Yes,No,33,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),152.78,4991.74,No,2024-10-27
+9939-ETASY,Male,0,Yes,No,17,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,132.81,2316.3,Yes,2024-10-28
+1957-ENUJB,Female,0,No,No,49,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),184.03,8910.4,No,2024-10-28
+7930-YRSWK,Female,0,No,No,34,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,155.32,5146.3,No,2024-10-28
+2079-BJOSY,Male,0,Yes,No,25,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),57.16,1452.36,Yes,2024-10-29
+4052-OKJUZ,Female,0,Yes,No,42,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),167.06,7173.7,No,2024-10-29
+7924-JIEFR,Male,1,Yes,No,63,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,143.24,9285.74,No,2024-10-29
+1549-YDMSO,Female,0,Yes,No,44,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),153.18,6747.01,No,2024-10-29
+9343-CLRCB,Male,0,Yes,No,32,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,124.1,3959.74,No,2024-10-30
+1966-RZUCD,Female,0,Yes,No,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),184.58,5875.32,Yes,2024-10-31
+6405-SVOXD,Female,0,Yes,No,56,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),192.64,10665.35,Yes,2024-11-01
+3131-OPOID,Male,0,No,No,33,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),201.1,6733.69,Yes,2024-11-01
+2386-ROJFO,Female,0,Yes,No,36,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check,136.74,4866.86,No,2024-11-01
+6703-PVBAT,Female,0,No,Yes,14,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),164.86,2274.7,No,2024-11-02
+9757-RZXAC,Female,0,Yes,No,47,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,169.2,8065.85,No,2024-11-02
+1920-JBMAJ,Male,0,No,No,41,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),178.53,7233.13,Yes,2024-11-02
+3456-WOLMV,Male,1,No,No,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),57.92,3017.66,No,2024-11-03
+5579-AVPKX,Male,0,Yes,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),50.16,1607.56,Yes,2024-11-03
+2991-DGPAY,Female,0,Yes,Yes,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,55.36,3190.57,No,2024-11-03
+1955-VGBBH,Female,0,No,No,37,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),175.17,6448.61,Yes,2024-11-04
+6952-ZFQZB,Female,0,No,No,48,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),178.36,8478.86,No,2024-11-04
+5713-DTLMR,Male,0,No,Yes,57,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,157.99,8923.82,No,2024-11-05
+3240-QXQIL,Female,0,Yes,No,64,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),146.51,9500.93,No,2024-11-05
+9337-GKSLG,Male,0,Yes,No,18,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),143.06,2637.56,Yes,2024-11-06
+4885-VTNXD,Male,0,Yes,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),54.78,2714.45,No,2024-11-06
+3486-WPOOL,Female,0,No,No,27,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,204.14,5602.8,Yes,2024-11-06
+8235-MPQGP,Female,0,Yes,Yes,66,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,155.57,10370.0,Yes,2024-11-06
+3984-AQVGK,Female,0,No,No,36,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),170.24,5962.44,Yes,2024-11-06
+3660-AFKJV,Female,0,Yes,Yes,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,31.02,1554.55,Yes,2024-11-07
+1216-HEWAT,Male,0,Yes,Yes,34,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),160.84,5541.58,No,2024-11-09
+1220-PRKVL,Female,0,No,No,58,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),179.25,10193.77,Yes,2024-11-10
+2389-HRQCY,Female,0,No,No,52,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),212.75,11259.5,Yes,2024-11-11
+5843-HZDPB,Female,0,Yes,No,41,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),187.79,7525.17,Yes,2024-11-11
+9709-BKUHV,Male,0,No,No,23,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),141.01,3158.91,No,2024-11-11
+3742-UPKGZ,Male,0,No,No,51,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,157.37,8089.87,Yes,2024-11-12
+9677-HSUWJ,Male,0,Yes,No,47,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),193.46,9153.52,No,2024-11-12
+9728-LPGGE,Female,0,No,No,36,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,190.59,6922.77,No,2024-11-12
+5842-MHYZO,Female,0,Yes,No,17,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),138.98,2363.71,Yes,2024-11-12
+7993-GHZRJ,Male,0,Yes,No,49,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Bank transfer (automatic),165.77,7971.07,No,2024-11-12
+8159-VFDCC,Female,0,No,No,30,No,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),148.32,4514.47,No,2024-11-12
+7208-VTVBM,Female,0,Yes,Yes,54,No,No phone service,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,75.33,4133.36,Yes,2024-11-14
+7893-TOJUH,Female,0,No,No,24,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Mailed check,148.47,3618.06,No,2024-11-14
+1451-CUGPT,Male,0,Yes,No,48,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,210.48,10036.14,Yes,2024-11-14
+1538-KCIBO,Male,0,Yes,No,52,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),133.46,6826.82,Yes,2024-11-15
+2556-WXADQ,Female,0,Yes,No,12,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),160.43,1903.53,No,2024-11-16
+5018-FAMIN,Female,0,Yes,No,57,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),216.02,12327.95,Yes,2024-11-16
+3967-JZSHD,Male,0,No,No,14,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,203.11,2885.4,No,2024-11-17
+2882-PLMGL,Female,0,Yes,Yes,40,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),177.2,7021.71,No,2024-11-18
+1826-EFIVD,Male,0,No,Yes,25,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,185.79,4755.71,No,2024-11-18
+4965-WFFGQ,Female,1,No,No,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),58.99,2713.38,Yes,2024-11-20
+4626-QQMSQ,Female,0,No,No,47,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,142.78,6865.37,Yes,2024-11-21
+4074-KOEJJ,Female,0,No,No,51,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),20.4,1011.47,No,2024-11-21
+9789-KTKXF,Male,1,No,No,45,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),161.03,7097.24,Yes,2024-11-22
+1772-JPGLH,Female,0,Yes,No,52,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,197.97,10017.86,No,2024-11-22
+9772-MCPUD,Female,0,Yes,No,21,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,157.07,3279.83,Yes,2024-11-24
+4107-EJJPZ,Male,0,No,Yes,49,No,No phone service,Fiber optic,Yes,No,No,No,No,No,Two year,No,Electronic check,97.51,4676.06,No,2024-11-24
+4969-KJWDE,Female,0,No,Yes,25,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,167.31,4095.48,Yes,2024-11-24
+8423-ITTYO,Male,0,Yes,No,36,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),152.68,5333.5,No,2024-11-24
+4048-MKOGG,Female,1,Yes,No,25,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),160.76,3958.62,Yes,2024-11-25
+4709-PEGOC,Male,0,Yes,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,62.15,2127.25,Yes,2024-11-28
+4879-QSFNI,Male,0,No,No,39,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),140.66,5406.18,No,2024-11-29
+9814-NQFQF,Female,0,No,Yes,53,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,192.33,9946.37,No,2024-11-29
+4204-OWMHZ,Male,0,No,No,45,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),185.32,8336.61,No,2024-12-01
+6435-JTURC,Female,0,Yes,Yes,26,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),148.09,3824.73,No,2024-12-01
+3540-YNQCM,Male,0,Yes,No,60,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),181.31,11187.51,No,2024-12-02
+1518-HCWJV,Female,0,No,No,64,No,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),129.58,8395.26,Yes,2024-12-02
+5237-KLKIK,Female,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,207.55,5459.42,No,2024-12-02
+8715-DOBXV,Female,0,Yes,No,39,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),137.37,5453.07,Yes,2024-12-03
+4326-YKABK,Male,0,Yes,No,55,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),125.37,6755.6,No,2024-12-03
+4309-AZGKC,Female,0,Yes,No,48,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),175.82,8691.3,No,2024-12-03
+1975-AWTSB,Male,0,Yes,No,61,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,188.33,11690.7,Yes,2024-12-04
+1081-KZVTZ,Male,0,Yes,No,65,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),152.21,9955.46,Yes,2024-12-07
+1669-JEOBS,Female,0,Yes,No,51,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,153.57,7777.07,Yes,2024-12-08
+5073-SYLGN,Male,0,Yes,Yes,36,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Mailed check,128.28,4648.51,No,2024-12-08
+3532-YGEUE,Male,0,No,No,24,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),129.42,3088.63,No,2024-12-08
+6064-EFYGC,Female,0,No,No,45,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,185.81,8216.92,Yes,2024-12-10
+4143-RTKBM,Female,0,No,No,14,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),138.09,1905.12,Yes,2024-12-11
+7501-KADIH,Male,0,No,No,22,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,202.73,4371.3,Yes,2024-12-11
+6212-CFSFP,Male,0,Yes,No,40,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),158.51,6199.55,Yes,2024-12-11
+4175-TECTO,Male,0,No,Yes,54,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,165.16,8992.99,Yes,2024-12-11
+4808-NSAAT,Male,0,No,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),59.05,2931.66,No,2024-12-11
+2859-ADTGE,Female,0,No,No,31,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),134.28,4117.38,No,2024-12-14
+6508-QWZXT,Female,0,Yes,No,36,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),145.22,5353.43,Yes,2024-12-15
+6381-ARQAM,Male,0,No,No,22,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,167.84,3628.37,No,2024-12-16
+2234-PVVTX,Male,0,Yes,No,47,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),193.93,9356.09,No,2024-12-16
+4865-OYBST,Female,1,Yes,No,50,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,161.31,8186.01,Yes,2024-12-17
+8284-YDXSJ,Male,0,No,No,62,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Two year,No,Mailed check,113.88,6880.54,Yes,2024-12-18
+2314-RROQJ,Male,0,Yes,No,34,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic),141.42,4928.62,No,2024-12-18
+6769-ZPMGC,Female,0,No,No,52,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,176.06,9298.08,Yes,2024-12-18
+2870-LGJUU,Female,0,No,No,15,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,194.88,2918.62,Yes,2024-12-19
+1228-DXCKF,Male,0,Yes,No,52,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),144.33,7466.44,No,2024-12-20
+1903-NBYHP,Female,0,No,No,43,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),209.87,9179.46,Yes,2024-12-20
+8195-DRSYN,Female,1,Yes,No,34,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),214.5,7434.88,No,2024-12-20
+3939-HSDBB,Female,0,Yes,Yes,33,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,141.25,4575.7,Yes,2024-12-20
+3246-JVWQR,Male,1,Yes,Yes,57,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,176.46,9945.58,No,2024-12-21
+5274-FXBFV,Female,1,No,No,30,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Mailed check,169.13,4930.81,No,2024-12-21
+9222-WLFNH,Female,0,Yes,No,16,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Bank transfer (automatic),169.97,2716.6,No,2024-12-21
+7427-IRZTK,Female,1,No,Yes,45,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),168.01,7405.85,Yes,2024-12-22
+3733-MDILB,Female,0,Yes,No,28,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),206.78,5939.46,Yes,2024-12-23
+3955-PECFE,Male,0,No,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),42.61,1136.78,Yes,2024-12-24
+4664-QFPRV,Female,0,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),186.16,5035.12,No,2024-12-25
+7209-IMIMJ,Male,0,No,No,38,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,191.75,7271.07,Yes,2024-12-25
+5157-ZIZWO,Female,0,Yes,No,22,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,177.18,3805.84,Yes,2024-12-25
+2633-QLCBC,Male,0,No,No,47,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,55.42,2630.32,Yes,2024-12-25
+4711-ZEHUN,Male,0,Yes,No,26,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,161.89,4322.2,No,2024-12-26
+1927-FTEHG,Male,0,No,No,41,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),173.54,6912.47,Yes,2024-12-28
+6777-ILSKU,Male,0,No,No,19,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,143.7,2669.28,No,2024-12-29
+4451-NEKKR,Female,0,No,No,60,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),68.12,4077.87,No,2024-12-30
+8148-OKBGY,Female,0,No,Yes,42,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),114.03,4765.88,Yes,2024-12-31
